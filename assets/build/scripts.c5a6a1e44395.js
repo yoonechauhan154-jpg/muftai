@@ -127,3 +127,35 @@ window.addEventListener('DOMContentLoaded', function () {
     loaded = true; render();
   }).catch(() => { failed = true; render(); });
 });
+
+// Motion layer: scroll reveal, card spotlight + gentle tilt. Transform/opacity only.
+window.addEventListener('DOMContentLoaded', function () {
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var targets = document.querySelectorAll(
+    '.section-panel, .category-card, .tool-card, .blog-card, .faq-item, .compare-table, .content-figure, .related-link');
+  if (!reduced && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    targets.forEach(function (el, i) {
+      el.classList.add('reveal');
+      el.style.setProperty('--d', (i % 4) * 80 + 'ms');
+      io.observe(el);
+    });
+  }
+  if (!reduced && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('.category-card, .tool-card, .blog-card').forEach(function (card) {
+      card.addEventListener('pointermove', function (ev) {
+        var r = card.getBoundingClientRect();
+        var x = (ev.clientX - r.left) / r.width, y = (ev.clientY - r.top) / r.height;
+        card.style.setProperty('--mx', (x * 100) + '%');
+        card.style.setProperty('--my', (y * 100) + '%');
+        card.style.transform = 'perspective(900px) rotateX(' + ((0.5 - y) * 5).toFixed(2) +
+          'deg) rotateY(' + ((x - 0.5) * 5).toFixed(2) + 'deg) translateY(-5px)';
+      });
+      card.addEventListener('pointerleave', function () { card.style.transform = ''; });
+    });
+  }
+});
