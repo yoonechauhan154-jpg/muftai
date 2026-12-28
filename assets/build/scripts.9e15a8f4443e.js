@@ -138,10 +138,73 @@ window.addEventListener('DOMContentLoaded', function () {
     entries.forEach(function (e) {
       if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
     });
-  }, { threshold: 0.1, rootMargin: '0px 0px -5% 0px' });
+  }, { threshold: 0, rootMargin: '0px 0px 12% 0px' });
+  var vh = window.innerHeight || 800;
   targets.forEach(function (el, i) {
+    // Never hide anything already on screen: hiding visible content on
+    // navigation reads as a slow page, especially on phones.
+    if (el.getBoundingClientRect().top < vh * 0.92) return;
     el.classList.add('reveal');
-    el.style.setProperty('--d', (i % 4) * 70 + 'ms');
+    el.style.setProperty('--d', (i % 3) * 40 + 'ms');
     io.observe(el);
   });
 });
+
+// Performance layer: AdSense (211KB loader + downstream requests) and the
+// chatbot used to load on every page view and compete with first paint on
+// phones. Load them on first interaction or when the browser is idle.
+// Ads still run (Auto Ads), just after the page itself is usable.
+(function () {
+  var cs = document.currentScript;
+  var adsClient = cs && cs.dataset.adsClient;
+  var chatbotUrl = cs && cs.dataset.chatbot;
+  var loaded = {};
+  function inject(key, src, attrs) {
+    if (!src || loaded[key]) return;
+    loaded[key] = true;
+    var el = document.createElement('script');
+    el.src = src; el.async = true;
+    if (attrs) for (var k in attrs) el.setAttribute(k, attrs[k]);
+    document.head.appendChild(el);
+  }
+  function loadChat() { inject('chat', chatbotUrl); }
+  function loadAds() {
+    if (adsClient) inject('ads',
+      'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + adsClient,
+      { crossorigin: 'anonymous' });
+  }
+  var interacted = false;
+  function onInteract() {
+    if (interacted) return; interacted = true;
+    loadChat(); loadAds();
+  }
+  ['pointerdown', 'touchstart', 'keydown', 'scroll'].forEach(function (ev) {
+    window.addEventListener(ev, onInteract, { once: true, passive: true });
+  });
+  function idle(fn, timeout) {
+    if ('requestIdleCallback' in window) requestIdleCallback(fn, { timeout: timeout });
+    else setTimeout(fn, timeout);
+  }
+  window.addEventListener('load', function () {
+    idle(loadChat, 1500);
+    idle(loadAds, 3500);
+  });
+  // Instant-feeling navigation: prefetch internal pages on touch/hover intent.
+  var prefetched = {};
+  function prefetch(a) {
+    var href = a && a.getAttribute('href');
+    if (!href || href[0] !== '/' || href.indexOf('//') === 0) return;
+    var path = href.split('#')[0];
+    if (!path || path === location.pathname || prefetched[path]) return;
+    prefetched[path] = true;
+    var l = document.createElement('link');
+    l.rel = 'prefetch'; l.href = path; l.as = 'document';
+    document.head.appendChild(l);
+  }
+  document.addEventListener('touchstart', function (e) {
+    prefetch(e.target.closest && e.target.closest('a'));
+  }, { passive: true });
+  document.addEventListener('mouseover', function (e) {
+    prefetch(e.target.closest && e.target.closest('a'));
+  }, { passive: true });
+})();
