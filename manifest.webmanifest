@@ -3,8 +3,8 @@
   "short_name": "MuftAI",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#070e28",
-  "theme_color": "#0f172a",
+  "background_color": "#faf5ec",
+  "theme_color": "#faf5ec",
   "description": "A curated directory of free AI tools with guides and reviews.",
   "icons": [
     {
