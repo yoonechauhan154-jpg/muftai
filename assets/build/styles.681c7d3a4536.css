@@ -74,3 +74,103 @@ details.faq{background:rgba(15,23,42,.6);border:1px solid rgba(148,163,184,.12);
 details.faq summary{cursor:pointer;font-weight:600;color:#f1f5f9}
 details.faq p{margin-top:10px;color:#cbd5e1}
 @media(max-width:640px){.author-photo{width:64px;height:64px}.content-figure{border-radius:16px}}
+/* ── MuftAI theme refresh (2026-12-29) ─────────────────────────────────────
+   Aurora gradient dark theme: vibrant accents, glass surfaces, polished
+   cards/tables/buttons. Pure CSS, no new dependencies. Overrides above. */
+:root{
+  --bg:#050816; --ink:#f1f5f9; --muted:#b6c2d9; --faint:#93a4c3;
+  --violet:#8b5cf6; --fuchsia:#d946ef; --cyan:#22d3ee; --amber:#fbbf24;
+  --grad:linear-gradient(92deg,#a78bfa 0%,#e879f9 48%,#22d3ee 100%);
+  --card:linear-gradient(160deg,rgba(30,27,75,.72),rgba(15,23,42,.82));
+  --line:rgba(167,139,250,.22); --shadow:0 18px 50px rgba(2,6,23,.55);
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-size:1.02rem;line-height:1.7;-webkit-font-smoothing:antialiased}
+::selection{background:rgba(217,70,239,.45);color:#fff}
+.page-body{min-height:100vh;background:
+  radial-gradient(900px 480px at 12% -6%,rgba(139,92,246,.34),transparent 62%),
+  radial-gradient(820px 460px at 88% -4%,rgba(34,211,238,.22),transparent 60%),
+  radial-gradient(760px 520px at 50% 108%,rgba(217,70,239,.16),transparent 62%),
+  linear-gradient(180deg,#070b21 0%,#050816 46%,#04060f 100%);
+  background-attachment:fixed}
+a{color:#c4b5fd}
+a:hover{color:#67e8f9;text-decoration:none}
+h1,h2,h3{letter-spacing:-.02em;color:#f8fafc}
+.section-header h1,.section-header h2,.hero-copy h1{font-weight:850}
+.hero-copy h1{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.section-header h2{position:relative;padding-bottom:12px}
+.section-header h2::after{content:"";position:absolute;left:0;bottom:0;width:72px;height:4px;border-radius:99px;background:var(--grad)}
+.section-header p,.section-intro{color:var(--muted)}
+.eyebrow{display:inline-block;padding:5px 14px;border-radius:999px;background:rgba(139,92,246,.16);border:1px solid var(--line);color:#ddd6fe;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+/* Sticky glass header */
+.site-header{background:rgba(7,10,32,.72);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid var(--line);box-shadow:0 10px 40px rgba(2,6,23,.45)}
+.brand-logo{font-size:1.45rem;font-weight:900;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.main-nav{gap:4px}
+.nav-link{color:#dbe4f5;font-weight:600;padding:8px 13px;border-radius:999px;transition:background .2s ease,color .2s ease}
+.nav-link:hover{background:rgba(139,92,246,.2);color:#fff}
+.nav-toggle{background:var(--grad);color:#fff;font-weight:700;box-shadow:0 10px 26px rgba(139,92,246,.4)}
+.mobile-menu .nav-link{background:rgba(30,27,75,.5)}
+.page-shell{padding:36px 0 48px}
+/* Hero + glass surfaces */
+.hero-copy,.hero-card{background:var(--card);border:1px solid var(--line);border-radius:30px;box-shadow:var(--shadow);backdrop-filter:blur(14px)}
+.hero-copy{padding:40px}
+.glass-card{background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);backdrop-filter:blur(14px);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+a.glass-card,.blog-card,.category-card,.tool-card{position:relative;overflow:hidden}
+.blog-card::before,.category-card::before,.tool-card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--grad);opacity:.85}
+.blog-card:hover,.category-card:hover,.tool-card:hover,.glass-card:hover{transform:translateY(-5px);border-color:rgba(232,121,249,.5);box-shadow:0 26px 60px rgba(76,29,149,.45)}
+.blog-card h3,.blog-card h4,.category-card h3,.tool-card h3{color:#f5f3ff}
+.blog-card p,.category-card p,.tool-card p{color:var(--muted)}
+.blog-card a{color:inherit}
+.tool-emoji{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;background:linear-gradient(145deg,rgba(139,92,246,.35),rgba(34,211,238,.22));border:1px solid var(--line);font-size:1.55rem}
+.tag{background:rgba(34,211,238,.12);border:1px solid rgba(34,211,238,.3);color:#a5f3fc;font-weight:600}
+/* Buttons */
+.button-primary,.btn-primary{background:linear-gradient(120deg,#7c3aed,#c026d3 55%,#0891b2);box-shadow:0 16px 42px rgba(168,85,247,.42)}
+.button-primary:hover,.btn-primary:hover{box-shadow:0 20px 52px rgba(217,70,239,.5)}
+.button-secondary,.btn-secondary{background:rgba(255,255,255,.07);border:1px solid var(--line);color:#f1f5f9}
+.button-secondary:hover,.btn-secondary:hover{background:rgba(139,92,246,.22)}
+/* Tables */
+.compare-table{display:table;border-collapse:separate;border-spacing:0;width:100%;background:rgba(13,17,45,.78);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.compare-table th{background:linear-gradient(120deg,rgba(124,58,237,.55),rgba(8,145,178,.45));color:#fff;font-weight:800;padding:15px 18px;border:0;text-align:left}
+.compare-table td{padding:15px 18px;border:0;border-top:1px solid rgba(148,163,184,.14);color:#dbe4f5;vertical-align:top}
+.compare-table tbody tr{transition:background .18s ease}
+.compare-table tbody tr:hover{background:rgba(139,92,246,.13)}
+.compare-table td a{font-weight:700;color:#c4b5fd}
+.compare-table td a:hover{color:#67e8f9}
+@media(max-width:720px){.compare-table{display:block;overflow-x:auto}}
+/* Article / blog copy */
+.blog-copy{padding:34px}
+.blog-copy p,.blog-copy li{color:#dbe4f5}
+.blog-copy h2{margin:30px 0 12px;font-size:1.55rem}
+.blog-copy h2:first-of-type{margin-top:8px}
+.blog-copy h3{margin:22px 0 8px}
+.blog-copy a{color:#c4b5fd;text-decoration:underline;text-decoration-color:rgba(196,181,253,.45);text-underline-offset:3px}
+.blog-copy a:hover{color:#67e8f9}
+.meta{color:var(--faint)}
+.breadcrumb{color:var(--faint)}
+.breadcrumb a{color:#a5b4fc}
+details.faq{background:rgba(21,24,60,.66);border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+details.faq summary{color:#f5f3ff}
+details.faq p{color:var(--muted)}
+.content-figure{border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}
+.meta.verified-note{border-left:3px solid var(--cyan);background:rgba(34,211,238,.1);color:#cffafe}
+.author-box{background:var(--card);border:1px solid var(--line)}
+/* Search */
+.search-page{background:rgba(13,17,45,.8);border:1px solid var(--line)}
+.search-input-wrapper{background:rgba(7,10,32,.85);border:1px solid var(--line)}
+.search-input-wrapper input{caret-color:#e879f9}
+.search-page.focused .search-input-wrapper{box-shadow:0 0 0 3px rgba(217,70,239,.28)}
+.search-result{background:rgba(30,27,75,.45);border:1px solid var(--line)}
+.search-result:hover{background:rgba(76,29,149,.4);border-color:rgba(232,121,249,.45)}
+.search-tag{background:rgba(139,92,246,.14);border:1px solid var(--line);color:#ede9fe}
+.search-tag:hover{background:rgba(217,70,239,.24)}
+/* Footer */
+.site-footer{border-top:1px solid var(--line);background:rgba(4,6,18,.72);backdrop-filter:blur(14px)}
+.footer-links,.footer-note{color:var(--faint)}
+.footer-links a{color:#b6c2d9}
+.footer-links a:hover{color:#67e8f9}
+/* Chat + feedback accents */
+.muftai-chat-btn,.muftai-chat-header,.muftai-msg-user,.muftai-chat-send{background:linear-gradient(135deg,#7c3aed,#c026d3 60%,#0891b2)}
+.muftai-chat-panel{background:rgba(7,10,32,.97);border:1px solid var(--line)}
+:focus-visible{outline:3px solid rgba(103,232,249,.85);outline-offset:3px}
+@media(max-width:680px){.hero-copy{padding:26px}.hero-copy h1{font-size:2.1rem}.blog-copy{padding:22px}.page-shell{padding:24px 0 36px}.section-header h2{font-size:1.6rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.blog-card:hover,.category-card:hover,.tool-card:hover,.glass-card:hover{transform:none}}
