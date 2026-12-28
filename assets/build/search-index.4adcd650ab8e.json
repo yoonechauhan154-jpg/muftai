@@ -1,0 +1,668 @@
+[
+  {
+    "url": "/",
+    "name": "Free AI tools for creators, developers and teams.",
+    "description": "Discover 27+ best free AI tools for video, image, text, audio, code, and open models. Curated guides, comparisons, and reviews for 2026.",
+    "category": "Site information"
+  },
+  {
+    "url": "/author/muftai-editorial-team",
+    "name": "MuftAI Editorial Team",
+    "description": "Who publishes MuftAI and how source checks differ from actual tool tests.",
+    "category": "Site information"
+  },
+  {
+    "url": "/cv-builder/",
+    "name": "Build a job-ready CV, free.",
+    "description": "Create a free ATS friendly resume online. Muftai CV Builder is a free resume builder and cv banane wala app free with Hindi support, live preview and PDF export.",
+    "category": "CV resource"
+  },
+  {
+    "url": "/cv-builder/ats-resume-guide",
+    "name": "ATS resume guide: keywords, format aur common galtiyan",
+    "description": "A practical ATS resume guide covering keyword matching, simple formatting, sections and common mistakes to avoid.",
+    "category": "CV resource"
+  },
+  {
+    "url": "/cv-builder/resume-tips-hindi",
+    "name": "Resume tips in Hindi: strong CV kaise banaye",
+    "description": "Hindi mein practical resume tips: CV format, achievements, skills aur fresher resume banane ka simple guide.",
+    "category": "CV resource"
+  },
+  {
+    "url": "/cv-builder/sample-resumes",
+    "name": "Popular roles ke liye sample resume ideas",
+    "description": "Role-wise resume examples and achievement ideas for designers, developers, marketers, sales professionals and managers.",
+    "category": "CV resource"
+  },
+  {
+    "url": "/cv-builder/templates",
+    "name": "Apne role ke hisaab se sahi resume template chuniye",
+    "description": "Choose a MuftAI resume layout, replace sample details and inspect the exported PDF before applying.",
+    "category": "CV resource"
+  },
+  {
+    "url": "/pages/about",
+    "name": "About MuftAI",
+    "description": "Who publishes MuftAI and how source checks differ from actual tool tests.",
+    "category": "Site information"
+  },
+  {
+    "url": "/pages/accessibility",
+    "name": "Accessibility Statement",
+    "description": "MuftAI commitment to web accessibility. Learn about our WCAG compliance efforts and how to report accessibility issues.",
+    "category": "Site information"
+  },
+  {
+    "url": "/pages/affiliate-disclosure",
+    "name": "Affiliate Disclosure",
+    "description": "MuftAI affiliate disclosure. How affiliate links work on our site and our commitment to honest, unbiased AI tool reviews.",
+    "category": "Site information"
+  },
+  {
+    "url": "/pages/ai-content-disclosure",
+    "name": "AI Content Disclosure",
+    "description": "How MuftAI uses AI in content creation. Our transparent approach to AI-assisted writing, fact-checking, and editorial review.",
+    "category": "Site information"
+  },
+  {
+    "url": "/pages/audio-tools",
+    "name": "Audio Tools — Free AI Tools 2026",
+    "description": "Compare free AI audio tools for music generation, text-to-speech, voice work and podcast production.",
+    "category": "Category"
+  },
+  {
+    "url": "/pages/blog",
+    "name": "AI Tool Guides",
+    "description": "Browse in-depth AI tool guides, tutorials, and comparisons for every category. Updated October 2026.",
+    "category": "Site information"
+  },
+  {
+    "url": "/pages/blog/adobe-firefly-guide",
+    "name": "How to Use Adobe Firefly in 2026 — Complete Guide",
+    "description": "Firefly free credits, commercial safety, and how it compares on output quality.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/ai-glossary-agentic-ai-reasoning-hindi",
+    "name": "AI Glossary: Agentic AI, System 1, Reasoning",
+    "description": "Agentic AI, System 1/System 2 thinking aur reasoning models — teen AI terms, MIT aur research sources se simple Hindi mein, beginners ke liye explained.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/ai-model-names-meaning-hindi",
+    "name": "AI Model Naam Ka Matlab: GPT, Claude, Gemini",
+    "description": "GPT-6 ka Sol, Claude ka Fable aur Gemini ka Flash — AI model ke naam mein chhupa generation aur tier ka system, September 2026 lineup ke saath samjhiye.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/ashna-ai-astra-agent-chat-hindi",
+    "name": "AshnaAI GPT-6 Astra Free Kaise Chalayein?",
+    "description": "app.ashna.ai/chat?agent=gpt-6-astra abhi live hai — AshnaAI par GPT-6 Astra agent chat ka verified status, free access limits aur API setup.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/bing-image-creator-guide",
+    "name": "How to Use Bing Image Creator in 2026 — Complete Guide",
+    "description": "Bing Image Creator speed credits explained, with prompt patterns that actually work.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/capcut-guide",
+    "name": "Check a CapCut export before editing a full video",
+    "description": "CapCut export conditions are unverified in this check. Check the export screen on the target platform before relying on a free workflow.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/chatgpt-guide",
+    "name": "Check ChatGPT free limits before a real task",
+    "description": "ChatGPT plan, model and feature access are unverified in this check because the relevant OpenAI pages were blocked. Check the current account and plan.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/claude-code-free-trial-kaise-le",
+    "name": "Claude Code Free Trial 2026 — Bina Card Hindi Guide",
+    "description": "Claude Code free mein kaise use karein — claude.ai free plan, naye API account ke $5 free credits aur maintainers ke 6 mahine ke Max plan ka poora tarika.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/claude-fable-5-1-free-access-hindi",
+    "name": "Claude Fable 5.1 Free Hai Kya? Plans Ka Sach",
+    "description": "Claude Fable 5.1 free plan par nahi milta. Pro ke usage credits, Max ka 50% rule aur API signup credit — September 2026 ke abhi verified raaste.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/claude-fable-5-1-kya-hai-hindi",
+    "name": "Claude Fable 5.1 Kya Hai — Mythos Class Samjha",
+    "description": "Claude Fable 5.1 Anthropic ka Sep 2026 model hai jo Mythos 5.1 ke saath aaya — specs, pricing, coding results aur kab isse use karna chahiye.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/claude-fable-5-2-leak-hindi",
+    "name": "Claude Fable 5.2 Leak — Rumor vs Reality",
+    "description": "Claude Fable 5.2 abhi released nahi hua. September 2026 ke leaks, stealth routing evidence aur rumored launch dates ka asli sach, source ke saath.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/claude-fable-5-free-hindi",
+    "name": "Claude Fable 5 Free Kaise Use Kare? Last Day Guide",
+    "description": "Claude Fable 5 ka free access khatam ho raha hai. Kya karein, kaunse options hain aur free access khatam hone ke baad aage ka kya raasta hai — poora plan.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/claude-guide",
+    "name": "How to Use Claude AI in 2026 — Complete Guide",
+    "description": "Claude free plan limits compared with free ChatGPT and Gemini, for real workloads.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/cline-free-models-glm-sonar-hindi",
+    "name": "Cline Free Models Setup: GLM, Sonar Kaise Chalein",
+    "description": "Cline free models ka asli setup — FREE-tagged promos, OpenRouter :free se GLM 5.2 aur Sonar ka sach. September 2026 ke verified steps ke saath.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/codeium-guide",
+    "name": "How to Use Codeium in 2026 — Complete Guide",
+    "description": "Codeium/Windsurf free completion limits and how it compares with Copilot free.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/cursor-guide",
+    "name": "How to Use Cursor AI in 2026 — Complete Guide",
+    "description": "Cursor free requests, tab completion limits and when the free tier runs dry.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/designarena-ai-free-design-tools-hindi",
+    "name": "DesignArena Kya Hai? Free AI Design Tools Samjha",
+    "description": "DesignArena (YC-backed) par website, image, game, 3D aur slides free bana sakte ho — kya free hai, video ka status, aur 197 models kaise compare karein.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/elevenlabs-guide",
+    "name": "How to Use ElevenLabs in 2026 — Complete Guide",
+    "description": "ElevenLabs free character limits and how the free tier sounds compared with paid.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/free-ai-tools-jaisa-chatgpt-2026",
+    "name": "Free ChatGPT Jaisa AI Tools 2026 — Practical Guide",
+    "description": "ChatGPT jaise text, image aur video tasks ke liye alternatives ko login, limits, pricing aur provider terms ke saath compare karne wali Hindi guide.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/freebuff-free-coding-agent-hindi",
+    "name": "Freebuff Kya Hai? Free AI Coding Agent Ki Guide",
+    "description": "Freebuff ek free CLI coding agent hai jisme terminal ads ke badle DeepSeek, GLM 5.2 aur Minimax M3 models milte hain. Jaaniye iske limits aur data rules.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/gemini-guide",
+    "name": "How to Use Google Gemini in 2026 — Complete Guide",
+    "description": "Gemini free tier explained: upload limits, context window and where it beats rivals.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/github-copilot-guide",
+    "name": "How to Use GitHub Copilot in 2026 — Complete Guide",
+    "description": "Copilot free monthly completions, chat limits and chat vs autocomplete tradeoffs.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/glm-5-2-free-api-key-hindi",
+    "name": "GLM 5.2 Free API Key Kaise Banaye 2026 — Hindi Guide",
+    "description": "GLM 5.2 free API key kaise banaye — z.ai aur bigmodel.cn dono platforms ka step-by-step tarika, free Flash models aur OpenAI-compatible code, Hindi guide.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/google-antigravity-kya-hai-free-hindi",
+    "name": "Google Antigravity Kya Hai? Free Kaise Chalein",
+    "description": "Google Antigravity ka agent-first app ab bhi $0 par free hai — kaunsa model milta hai, download se pehle task tak ke official steps, aur free limits.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/gpt-6-astra-coding-agents-hindi",
+    "name": "GPT-6 Astra Coding & Agents: Kya Kar Pata Hai",
+    "description": "GPT-6 Astra se coding aur agents ka asli hal — Codex, SonarSource aur Endor Labs ke independent numbers, reasoning tier tips aur quota reality.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/gpt-6-astra-free-access-hindi",
+    "name": "GPT-6 Astra Free Kaise Use Karein? Asli Raaste",
+    "description": "GPT-6 Astra free mein milega ya nahi — September 2026 ka asli jawab, Work/Codex wala sasta plan, ashna.ai route aur API ke 4 sasta karne wale tricks.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/gpt-6-astra-kya-hai-hindi",
+    "name": "GPT-6 Astra Kya Hai? Simple Mein Samjha",
+    "description": "GPT-6 Astra OpenAI ka naya flagship model hai — 1M context aur computer use ke saath. Jaaniye ye kya hai, kaisa hai aur free users ko milega ya nahi.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/gpt-6-astra-vs-gpt-5-6-sol-hindi",
+    "name": "GPT-6 Astra vs GPT-5.6 Sol — Kya Badla?",
+    "description": "GPT-6 Astra vs GPT-5.6 Sol: official specs, benchmarks, speed aur pricing ka asli comparison — aur 272K context wala viral claim jo galat nikla.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/heygen-guide",
+    "name": "Check a short Hindi presenter script in HeyGen",
+    "description": "HeyGen lists three free videos per month, up to one minute each. Check paid watermark removal and test Hindi pronunciation before using it for a channel.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/higgsfield-ai-24-hour-free-trial-hindi",
+    "name": "Higgsfield AI Free Trial 2026 — Pricing Aur Trial Claim",
+    "description": "Higgsfield pricing aur 24-hour trial claim ko official page ke against kaise check karein; 7-day unlimited aur free-plan limits ko qualify karke samjhein.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/huggingchat-guide",
+    "name": "Compare two models in HuggingChat without hiding the cost",
+    "description": "HuggingChat uses Hugging Face Inference Providers. Current billing documentation lists no included credits for free users. Check the cost before sending.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/hyperagent-500-free-credit-sach-hindi",
+    "name": "HyperAgent Free Credit $500: Sach Ya Nahi?",
+    "description": "HyperAgent free credit ke $500 claim ka official docs mein koi zikr nahi milta. Jaaniye verified plans, credits aur ChatGPT connection ka fayda.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/jev-ai-free-hai-kya-pricing",
+    "name": "Jev AI Free Hai Kya? Pricing Aur Access Ki Sach",
+    "description": "Jev AI free hai ya nahi? TypeSafe ka chatless model $0.042 per million input tokens par chalta hai aur output free hai — poori pricing aur access detail.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/jev-ai-kya-hai-hindi",
+    "name": "Jev AI Kya Hai? Chatless Model Ki Poori Guide",
+    "description": "Jev AI TypeSafe AI ka chatless model hai jo 70-500ms mein typed decisions deta hai. Jaaniye Jev kya hai, kaise kaam karta hai aur kis kaam ke liye hai.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/jev-use-cases-hindi",
+    "name": "Jev Use Cases: Developers Jev Kaise Chala Rahe Hain",
+    "description": "Real Jev use cases — agent evaluation, bots, routing aur automation ke verified numbers: 791 decisions wala test, LangChain evals aur 1000 emails ka bill.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/jev-vs-chatgpt-hindi",
+    "name": "Jev vs ChatGPT — Ye Chatbot Hi Nahi Hai",
+    "description": "Jev vs ChatGPT ka asli farak — 791 decisions ka independent test, speed-cost numbers aur kis kaam mein kaun jeetta hai. Padhkar decide kijiye.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/kling-ai-guide",
+    "name": "How to Use Kling AI in 2026 — Complete Guide",
+    "description": "What 66 daily credits actually gets you, what each scene costs, and where Kling falls short.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/leonardo-ai-guide",
+    "name": "How to Use Leonardo AI in 2026 — Complete Guide",
+    "description": "Leonardo free tokens, what they buy, and how to stop wasting them on re-rolls.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/llama-3-guide",
+    "name": "How to Use Llama 3 in 2026 — Complete Guide",
+    "description": "Running Llama 3 locally: VRAM requirements, quantisation and expected quality.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/lm-arena-side-by-side-compare-hindi",
+    "name": "LM Arena Side-by-Side Se Models Compare Karein",
+    "description": "lmarena.ai aur arena.ai ek hi site hain — LM Arena side-by-side par top AI models free compare karne ke exact steps, modes aur leaderboard rules.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/mistral-guide",
+    "name": "How to Use Mistral in 2026 — Complete Guide",
+    "description": "Mistral free API and open weights: rate limits, context length and use cases.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/monkeycode-free-tokens-sach-hindi",
+    "name": "MonkeyCode Free Tokens 30M: Sach Kya Hai?",
+    "description": "MonkeyCode ke 30M tokens/day free offer ka sach: official pricing par free plan ab 10M tokens/day hai. Jaaniye limits, paid plans aur self-host kharcha.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/mubert-guide",
+    "name": "How to Use Mubert in 2026 — Complete Guide",
+    "description": "Mubert free generation limits for background music and loop creation.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/nvidia-free-ai-model-kaise-use-kare",
+    "name": "NVIDIA Free AI Models 2026 — build.nvidia.com Guide",
+    "description": "NVIDIA ke free AI models (Llama, DeepSeek, Sarvam) kaise use karein bina card ke — build.nvidia.com se free inference credits lene ka poora Hindi tarika.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/ollama-local-ai-models-free-hindi",
+    "name": "Ollama Se Local AI Kaise Chalayein (Free)",
+    "description": "Ollama se apne PC par AI models free chalayein — koi cloud, koi API bill nahi. Install, gemma4/qwen3.5 jaise models, hardware limits aur mistakes.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/opencode-setup-vs-claude-code-cursor-hindi",
+    "name": "OpenCode Kya Hai? Claude Code vs Cursor Setup",
+    "description": "OpenCode free open-source AI coding agent hai — terminal, desktop ya IDE extension par apne model ke saath chalayein. Claude Code/Cursor se farak dekhlo.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/perplexity-guide",
+    "name": "How to Use Perplexity in 2026 — Complete Guide",
+    "description": "Perplexity free searches per day, and when a normal search engine is the better answer.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/pick-right-free-ai-tool-hindi",
+    "name": "Free AI Tool Kaise Chunein: Chat, Code, Image",
+    "description": "Kaunsa free AI tool aapke kaam ka hai — chat, coding, image ya agent? Cloud vs local samet ek decision framework, September 2026 ke free tiers ke saath.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/playground-ai-guide",
+    "name": "How to Use Playground AI in 2026 — Complete Guide",
+    "description": "Playground free generations: model choice, token budget and export limits.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/puterjs-free-ai-bina-api-key",
+    "name": "Puter.js Se Free AI Kaise Use Kare Bina API Key 2026",
+    "description": "Puter.js se free AI kaise use karein bina API key ke — User Pays model, 400+ text, image aur speech models, aur production mein kaise lagayein, tarika.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/replit-ai-guide",
+    "name": "Scope a small Replit prototype within Starter limits",
+    "description": "Replit Starter has daily Agent credits with a monthly cap and one free published app. Check the publishing lifetime and badge before planning a project.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/runway-guide",
+    "name": "Plan a Runway clip before spending trial credits",
+    "description": "Runway gives Free accounts 125 one-time credits. Compare that allowance with paid monthly credits and check billing before starting a project.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/sdxl-guide",
+    "name": "How to Use SDXL in 2026 — Complete Guide",
+    "description": "SDXL local generation, VRAM needs and why people still choose it over newer models.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/stable-diffusion-guide",
+    "name": "How to Use Stable Diffusion in 2026 — Complete Guide",
+    "description": "Running Stable Diffusion locally for free, and the hardware you actually need.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/suno-ai-guide",
+    "name": "How to Use Suno AI in 2026 — Complete Guide",
+    "description": "Suno free credits, song length limits and commercial rights on the free tier.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/uberduck-guide",
+    "name": "How to Use Uberduck AI in 2026 — Complete Guide",
+    "description": "UberDuck royalty-free sound effects and what the free library does not cover.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/veo-3-guide",
+    "name": "Check which Veo product and allowance you can use",
+    "description": "Do not assume Veo is included in a free AI Studio account. API pricing, Flow access and Gemini subscriptions are different products with different.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/blog/whisper-guide",
+    "name": "How to Use Whisper in 2026 — Complete Guide",
+    "description": "Whisper for free transcription: accuracy tiers, speed and language coverage.",
+    "category": "Guide"
+  },
+  {
+    "url": "/pages/code-tools",
+    "name": "Coding Tools — Free AI Tools 2026",
+    "description": "Compare AI coding assistants, IDE extensions and cloud editors for writing, debugging and deploying software.",
+    "category": "Category"
+  },
+  {
+    "url": "/pages/contact",
+    "name": "Humein contact kijiye",
+    "description": "Report a wrong free-tier figure, request a correction, suggest a tool, or ask about a listing on MuftAI. We prioritise pricing errors.",
+    "category": "Site information"
+  },
+  {
+    "url": "/pages/cookie-policy",
+    "name": "Cookie Policy",
+    "description": "Learn about the cookies MuftAI uses for site functionality, analytics, and advertising. Manage your cookie preferences.",
+    "category": "Site information"
+  },
+  {
+    "url": "/pages/copyright-notice",
+    "name": "Copyright Notice",
+    "description": "Copyright information for MuftAI content, guides, and original material. Learn about permitted use and DMCA procedures.",
+    "category": "Site information"
+  },
+  {
+    "url": "/pages/disclaimer",
+    "name": "Disclaimer",
+    "description": "Important disclaimer for MuftAI. Understand the limitations of our AI tool recommendations, guides, and directory listings.",
+    "category": "Site information"
+  },
+  {
+    "url": "/pages/dmca",
+    "name": "DMCA Policy",
+    "description": "DMCA takedown policy for MuftAI. How to report copyright infringement and our process for handling DMCA notices.",
+    "category": "Site information"
+  },
+  {
+    "url": "/pages/editorial-policy",
+    "name": "Editorial Policy",
+    "description": "How MuftAI selects, reviews, and updates AI tool listings. Our commitment to accuracy, fairness, and editorial independence.",
+    "category": "Site information"
+  },
+  {
+    "url": "/pages/image-tools",
+    "name": "Image Tools — Free AI Tools 2026",
+    "description": "Compare free AI image generators for concept art, product visuals, social graphics and marketing assets.",
+    "category": "Category"
+  },
+  {
+    "url": "/pages/models-tools",
+    "name": "Open Models — Free AI Tools 2026",
+    "description": "Compare open AI models that can run locally or through compatible hosted services for language, image and speech tasks.",
+    "category": "Category"
+  },
+  {
+    "url": "/pages/privacy-policy",
+    "name": "Privacy Policy",
+    "description": "Read MuftAI privacy policy. Learn how we handle data, cookies, and third-party links on our free AI tools directory.",
+    "category": "Site information"
+  },
+  {
+    "url": "/pages/terms",
+    "name": "Terms of Service",
+    "description": "Terms and conditions for using MuftAI free AI tools directory. Understand your rights, limitations, and usage guidelines.",
+    "category": "Site information"
+  },
+  {
+    "url": "/pages/text-tools",
+    "name": "Text Tools — Free AI Tools 2026",
+    "description": "Compare AI chatbots and writing assistants for drafting, research, brainstorming and coding help, with access limits clearly labelled.",
+    "category": "Category"
+  },
+  {
+    "url": "/pages/video-tools",
+    "name": "Video Tools — Free AI Tools 2026",
+    "description": "Compare free AI video generators, motion tools and editors for short-form video, marketing clips and creative projects.",
+    "category": "Category"
+  },
+  {
+    "url": "/tools/adobe-firefly",
+    "name": "Adobe Firefly — Free AI Tool Guide 2026",
+    "description": "Adobe Firefly ka free plan image generation ke liye har mahine chhota credit allowance deta hai — jo exact number Adobe pricing page par confirm nahi kar.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/bing-image-creator",
+    "name": "Bing Image Creator — Free AI Tool Guide 2026",
+    "description": "Bing Image Creator par standard speed par images ki koi limit nahi hai, lekin boosts WEEKLY hain, daily nahi, aur max size 1024x1024 hi rehta hai.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/capcut",
+    "name": "CapCut free exports: watermark conditions",
+    "description": "CapCut export conditions are unverified in this check. Check the export screen on the target platform before relying on a free workflow.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/chatgpt",
+    "name": "ChatGPT free access and limits: what to check",
+    "description": "ChatGPT plan, model and feature access are unverified in this check because the relevant OpenAI pages were blocked. Check the current account and plan.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/claude",
+    "name": "Claude AI — Free AI Tool Guide 2026",
+    "description": "Claude gehri samajh, lambi writing aur strong memory handling wale business workflows ke liye bana hai. Free plan roz ke sawaalon ke liye kaafi hai aur.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/codeium",
+    "name": "Codeium — Free AI Tool Guide 2026",
+    "description": "Woh free autocomplete extension jo Codeium ke naam se chalta tha, ab bhi Windsurf Plugins ke naam se aata hai, aur uska editor ab Devin Desktop ban chuka.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/cursor",
+    "name": "Cursor AI — Free AI Tool Guide 2026",
+    "description": "Cursor ek AI coding editor hai jo smart code completion, debugging help aur project context ek hi jagah deta hai. Free Hobby plan par koi credit card.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/elevenlabs",
+    "name": "ElevenLabs — Free AI Tool Guide 2026",
+    "description": "ElevenLabs narration, voiceovers aur AI-generated characters ke liye realistic spoken audio banata hai, aur voice cloning bhi bahut strong hai. Free plan.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/gemini",
+    "name": "Google Gemini — Free AI Tool Guide 2026",
+    "description": "Gemini search, chat aur document tools ko Google knowledge graph aur multimodal abilities ke saath jodta hai. Koi bhi paid plan na ho tab bhi yeh chalta.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/github-copilot",
+    "name": "GitHub Copilot — Free AI Tool Guide 2026",
+    "description": "GitHub Copilot editors aur GitHub repos ke andar code suggestions, completions aur context-aware help deta hai. Iska Free plan sach mein $0 hai, jismein.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/heygen",
+    "name": "HeyGen free plan: video limits and upgrades",
+    "description": "HeyGen lists three free videos per month, up to one minute each. Check paid watermark removal and test Hindi pronunciation before using it for a channel.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/huggingchat",
+    "name": "HuggingChat access and inference credits",
+    "description": "HuggingChat uses Hugging Face Inference Providers. Current billing documentation lists no included credits for free users. Check the cost before sending.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/kling-ai",
+    "name": "Kling AI — Free AI Tool Guide 2026",
+    "description": "Kling AI roz ke 66 free credits deta hai, aur wahi credits social clips aur branded videos ke liye kaafi hain. Free plan par bhi 5 second tak ka video.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/leonardo-ai",
+    "name": "Leonardo AI — Free AI Tool Guide 2026",
+    "description": "Leonardo AI roz 150 free tokens deta hai, lekin har generated image PUBLIC rehti hai. Free plan par private mode bilkul nahi hai, aur generation.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/llama-3",
+    "name": "Llama 3 — Free AI Tool Guide 2026",
+    "description": "Llama 3 ek open-source large language model hai jo local inference, research aur custom applications ke liye optimize kiya gaya hai. Free mein local.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/mistral",
+    "name": "Mistral — Free AI Tool Guide 2026",
+    "description": "Mistral ek halka aur efficient open model hai jo chat se summarization tak local AI use cases mein achhi performance deta hai. Le Chat Free mein messages.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/mubert",
+    "name": "Mubert — Free AI Tool Guide 2026",
+    "description": "Mubert royalty-free licensing ke saath videos, podcasts aur presentations ke liye custom background music aur tracks banata hai. Free plan par mahine ke.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/perplexity",
+    "name": "Perplexity — Free AI Tool Guide 2026",
+    "description": "Perplexity.ai search aur chat ko source-backed jawab ke saath jodta hai, jo research, fact-checking aur fast insights ke liye kaam aata hai. Basic use.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/playground-ai",
+    "name": "Playground AI — Free AI Tool Guide 2026",
+    "description": "Playground AI free plan par har 3 ghante mein 10 images deta hai, bina watermark ke, plus roz 2 downloads. Yahan ",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/replit-ai",
+    "name": "Replit free Starter plan: limits before you build",
+    "description": "Replit Starter has daily Agent credits with a monthly cap and one free published app. Check the publishing lifetime and badge before planning a project.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/runway",
+    "name": "Runway free credits and paid plans",
+    "description": "Runway gives Free accounts 125 one-time credits. Compare that allowance with paid monthly credits and check billing before starting a project.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/sdxl",
+    "name": "SDXL — Free AI Tool Guide 2026",
+    "description": "SDXL naya open image model hai jo photorealistic, high-detail creative images banata hai aur prompt control bhi mazboot deta hai. Compatible open-source.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/stable-diffusion",
+    "name": "Stable Diffusion — Free AI Tool Guide 2026",
+    "description": "Stable Diffusion open-source model hai, isliye community web apps par generation UNLIMITED aur free rehti hai. Koi mandatory account sign-in nahi.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/suno-ai",
+    "name": "Suno AI — Free AI Tool Guide 2026",
+    "description": "Suno AI creators ko simple prompts aur style controls se poore songs, beats aur audio sketches banane mein madad karta hai. Free plan par roz 50 credits.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/uberduck",
+    "name": "Uberduck AI — Free AI Tool Guide 2026",
+    "description": "Uberduck hazaron voices, celebrity styles aur AI audio features ke saath playful voice aur song synthesis deta hai. Free tier par daily synthesis limited.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/veo-3",
+    "name": "Google Veo access: API versus consumer plans",
+    "description": "Do not assume Veo is included in a free AI Studio account. API pricing, Flow access and Gemini subscriptions are different products with different.",
+    "category": "Tool"
+  },
+  {
+    "url": "/tools/whisper",
+    "name": "Whisper — Free AI Tool Guide 2026",
+    "description": "Whisper 99 se zyada languages mein automated speech recognition deta hai aur audio projects ke liye reliable transcription. Open-source repository se ise.",
+    "category": "Tool"
+  }
+]

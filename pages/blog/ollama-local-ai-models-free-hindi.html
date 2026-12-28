@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ollama Se Local AI Kaise Chalayein (Free) | MuftAI</title>
+<meta name="description" content="Ollama se apne PC par AI models free chalayein — koi cloud, koi API bill nahi. Install, gemma4/qwen3.5 jaise models, hardware limits aur mistakes.">
+<link rel="canonical" href="https://muftai.pages.dev/pages/blog/ollama-local-ai-models-free-hindi">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="MuftAI Editorial Team">
+<meta name="theme-color" content="#0f172a">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MuftAI">
+<meta property="og:locale" content="hi_IN">
+<meta property="og:title" content="Ollama Se Local AI Kaise Chalayein (Free) | MuftAI">
+<meta property="og:description" content="Ollama se apne PC par AI models free chalayein — koi cloud, koi API bill nahi. Install, gemma4/qwen3.5 jaise models, hardware limits aur mistakes.">
+<meta property="og:url" content="https://muftai.pages.dev/pages/blog/ollama-local-ai-models-free-hindi">
+<meta property="og:image" content="https://muftai.pages.dev/images/og/ollama-local-ai-models-free-hindi.png">
+<meta property="og:image:secure_url" content="https://muftai.pages.dev/images/og/ollama-local-ai-models-free-hindi.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ollama Se Local AI Kaise Chalayein (Free) | MuftAI">
+<meta property="article:published_time" content="2026-09-23">
+<meta property="article:modified_time" content="2026-09-23">
+<meta property="article:author" content="MuftAI Editorial Team">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ollama Se Local AI Kaise Chalayein (Free) | MuftAI">
+<meta name="twitter:description" content="Ollama se apne PC par AI models free chalayein — koi cloud, koi API bill nahi. Install, gemma4/qwen3.5 jaise models, hardware limits aur mistakes.">
+<meta name="twitter:image" content="https://muftai.pages.dev/images/og/ollama-local-ai-models-free-hindi.png">
+<meta name="twitter:image:alt" content="Ollama Se Local AI Kaise Chalayein (Free) | MuftAI">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="stylesheet" href="/assets/build/styles.241dd8d49068.css">
+<script defer src="/assets/build/scripts.97a1c1e7fe1a.js" data-search-index="/assets/build/search-index.4adcd650ab8e.json"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1294547754833643" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Ollama Se Local AI Kaise Chalayein (Free)", "description": "Ollama se apne PC par AI models free chalayein — koi cloud, koi API bill nahi. Install, gemma4/qwen3.5 jaise models, hardware limits aur mistakes.", "datePublished": "2026-09-23", "url": "https://muftai.pages.dev/pages/blog/ollama-local-ai-models-free-hindi", "inLanguage": "hi-Latn", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://muftai.pages.dev/pages/blog/ollama-local-ai-models-free-hindi", "dateModified": "2026-10-08"}, "author": {"@context": "https://schema.org", "@type": "Organization", "name": "MuftAI Editorial Team", "url": "https://muftai.pages.dev/author/muftai-editorial-team", "parentOrganization": {"@type": "Organization", "name": "MuftAI", "url": "https://muftai.pages.dev/"}}, "publisher": {"@type": "Organization", "name": "MuftAI", "logo": {"@type": "ImageObject", "url": "https://muftai.pages.dev/favicon.svg"}}, "image": "https://muftai.pages.dev/images/og/ollama-local-ai-models-free-hindi.png", "dateModified": "2026-10-08"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://muftai.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://muftai.pages.dev/pages/blog"}, {"@type": "ListItem", "position": 3, "name": "Ollama Se Local AI Kaise Chalayein (Free)", "item": "https://muftai.pages.dev/pages/blog/ollama-local-ai-models-free-hindi"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ImageObject", "contentUrl": "https://muftai.pages.dev/images/og/ollama-local-ai-models-free-hindi.png", "encodingFormat": "image/png", "width": 1200, "height": 630, "caption": "Ollama Se Local AI Kaise Chalayein (Free)"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ollama bilkul free hai?", "acceptedAnswer": {"@type": "Answer", "text": "Haan — local models ke liye \"always free\" (Ollama ki apni pricing, September 2026 verified): koi signup, koi daily limit, koi API bill nahi. Optional paid cheez sirf unka cloud layer hai — Pro plan $20/mo jisme hosted models aur faster throughput milte hain. Local chalana hai toh paisa zero."}}, {"@type": "Question", "name": "Ollama ke liye mera laptop enough hai?", "acceptedAnswer": {"@type": "Answer", "text": "Thumb rule: 8GB RAM → 3B-8B models (llama3.2, gemma4:e2b); 16GB → 14B-27B; 32GB ya VRAM wala GPU → 30B+ class. Ek cheez samajh lijiye, kyunki gemma4 ke tags dekh kar confusion hoti hai. Ollama ke Gemma 4 family mein \"E\" ka matlab hai \"effective\" parameters — yaani model asal mein bada hai lekin sirf itne parameters chalate hain. Ye tags edge devices ke liye banaye gaye hain. | Tag | Effective params | Download | Context | | --- | --- | --- | --- | | gemma4:e2b | 2.3B effective (5.1B embeddings ke saath) | 7.2 GB | 128K | | gemma4:e4b | 4.5B effective (8B embeddings ke saath) | 9.6 GB | 128K | | gemma4:12b | 12B | 7.6 GB | 256K | | gemma4:26b | 25.2B (MoE, sirf 3.8B active) | 19 GB | 256K | | gemma4:31b | 30.7B dense | 20 GB | 256K | Dekhiye :e2b disk par 7.2 GB hai jabki :12b sirf 7.6 GB — yaani bada number chhota download bhi ho sakta hai. Isliye size guess karke nahi, tag dekh kar decide kijiye. Official minimum spec Ollama publish nahi karta. Sabse pakka test: ollama run llama3.2 chala lijiye — 30 second mein clear ho jaayega ki speed acceptable hai ya nahi."}}, {"@type": "Question", "name": "Ollama aur ChatGPT/Claude ka farak kya hai?", "acceptedAnswer": {"@type": "Answer", "text": "ChatGPT/Claude cloud par chalte hain — data company ke server jata hai, monthly/API bill hota hai. Ollama models aapke machine par chalte hain: data bahar nahi jaata, internet optional hai (download ke baad), aur bill zero. Trade-off: open models abhi top closed models se quality mein peeche hain — daily heavy writing/research ke liye cloud, private/local tasks ke liye Ollama."}}, {"@type": "Question", "name": "Ollama se kaunse models chalayein (2026)?", "acceptedAnswer": {"@type": "Answer", "text": "Beginners ke liye: llama3.2 (halke laptop), gemma4 (Google ka naya multimodal, vision+tools), qwen3.5 (multimodal family), gpt-oss (reasoning), qwen2.5-coder (coding). Library mein tools/thinking/vision tags se pata chalta hai kya support hai — aur cloud tag wale models hosted hain, local nahi."}}]}</script>
+<link rel="stylesheet" href="/assets/build/site-ui.df519eaba238.css">
+</head>
+<body class="page-body">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+<div class="site-shell header-shell">
+<a class="brand-logo" href="/">MuftAI</a>
+<nav class="main-nav" aria-label="Primary navigation"><a class="nav-link" href="/">Home</a><a class="nav-link" href="/cv-builder/">CV Builder</a><a class="nav-link" href="/pages/video-tools">Video</a><a class="nav-link" href="/pages/image-tools">Image</a><a class="nav-link" href="/pages/text-tools">Text</a><a class="nav-link" href="/pages/audio-tools">Audio</a><a class="nav-link" href="/pages/code-tools">Code</a><a class="nav-link" href="/pages/models-tools">Models</a><a class="nav-link" href="/pages/blog">Blog</a><a class="nav-link" href="/pages/search">Search</a></nav>
+<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" id="mobileToggle">Menu</button>
+</div>
+<div class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Mobile navigation" hidden><a class="nav-link" href="/">Home</a><a class="nav-link" href="/cv-builder/">CV Builder</a><a class="nav-link" href="/pages/video-tools">Video</a><a class="nav-link" href="/pages/image-tools">Image</a><a class="nav-link" href="/pages/text-tools">Text</a><a class="nav-link" href="/pages/audio-tools">Audio</a><a class="nav-link" href="/pages/code-tools">Code</a><a class="nav-link" href="/pages/models-tools">Models</a><a class="nav-link" href="/pages/blog">Blog</a><a class="nav-link" href="/pages/search">Search</a></div>
+</header>
+<main class="page-shell" id="main-content">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/pages/blog">Blog</a> › <span aria-current="page">Ollama Se Local AI Kaise Chalayein (Free)</span></nav>
+<section class="section-panel">
+<div class="section-header"><span class="eyebrow">Guide</span><h1>Ollama Se Local AI Kaise Chalayein (Free)</h1><p>Ollama se apne PC par AI models free chalayein — koi cloud, koi API bill nahi. Install, gemma4/qwen3.5 jaise models, hardware limits aur mistakes.</p><p class="meta">September 23, 2026 · 6 min read · Published date retained</p>
+<p class="meta verified-note">Source references checked 2026-10-08; no hands-on result is claimed.</p></div>
+<article class="blog-copy glass-card">
+<figure class="content-figure"><img src="/images/og/ollama-local-ai-models-free-hindi.png" alt="Ollama Se Local AI Kaise Chalayein (Free) — key facts card" width="1200" height="630" loading="eager" fetchpriority="high" decoding="async"><figcaption>Illustrative editorial card; not a screenshot or evidence of a tool test.</figcaption></figure>
+<p><strong>Ollama ek free tool hai jo aapke computer par AI models chalata hai — internet bill, API key aur subscription, teeno ki zaroorat nahi.</strong></p>
+<p>Site ka apna line hai (September 2026 check): <strong>"Local models are always free"</strong> — aur <strong>9 million+ developers</strong> ise use karte hain.</p>
+<p>Ye beginner setup guide hai: install se lekar pehle <code>ollama run</code> tak. Sab kuch maine official download/library pages se 23 September 2026 ko verify karke likha hai.</p>
+<h2>Ollama hai kya</h2>
+<p>Ollama ek local model runner hai — Meta Llama, Google Gemma, Qwen, DeepSeek, Microsoft Phi jaise <strong>open models</strong> aapke laptop par download karke chalata hai. Ek lightweight service background mein chalta hai (default port <code>localhost:11434</code>).</p>
+<p>Us service se aap terminal se chat kar sakte hain, <strong>ya</strong> apne dusre tools ko isi local API se connect kar sakte hain — coding agents, Open WebUI, apne scripts.</p>
+<p>Do baatein isse 2026 mein alag banati hain:</p>
+<ul class="list-panel"><li><strong>Local + cloud hybrid:</strong> Ollama ab cloud models bhi serve karta hai (US/Europe/Singapore hosted). Lekin <strong>jo local chal raha hai wo hamesha machine par hi rehta hai</strong> — koi tracking nahi. Cloud optional hai, zaroori nahi.</li><li><strong>Agent-ready:</strong> site explicitly kehti hai — Claude Code, Codex, OpenCode, VS Code, n8n jaise tools "ek command se" Ollama models par launch ho sakte hain. Matlab local AI ab sirf "chat window" nahi, dev workflow ka backend hai.</li></ul>
+<h2>Step 1: Install (2 minute)</h2>
+<p>Official <code>ollama.com/download</code> se, teeno platforms:</p>
+<pre class="code-block"><code class="language-bash"># Linux (Ubuntu/Debian terminal)
+curl -fsSL https://ollama.com/install.sh | sh
+
+# macOS: "Download for macOS" — macOS 14 Sonoma+ chahiye
+# Windows: download page se installer (.exe) lo, double-click</code></pre>
+<p>Install ke baad verify kijiye: terminal mein <code>ollama --version</code>. Windows/Linux par app system tray mein background chal jaata hai; macOS mein Ollama menu bar app milta hai.</p>
+<h2>Step 2: Pehla model download aur run</h2>
+<pre class="code-block"><code class="language-bash">ollama run llama3.2     # chhota model — 8GB RAM wale laptops par bhi friendly
+ollama run gemma4       # Google ka naya model (library mein kuch hi din pehle updated!)
+ollama run qwen3.5      # multimodal Qwen — 0.8b se 122b tak sizes
+ollama run gpt-oss      # OpenAI ke open-weight reasoning models (20b/120b)</code></pre>
+<p>Pehli baar command model ko pull karti hai (library page par size tag dekh lijiye — <code>4b</code>, <code>12b</code>, <code>27b</code>…), phir chat shuru. <code>ollama list</code> se download kiye models dikhte hain, <code>ollama rm &lt;model&gt;</code> se delete.</p>
+<p><strong>Beginner ke liye mera order:</strong> <code>llama3.2</code> (3B, halke laptop) → <code>qwen2.5-coder</code> (coding) → <code>gemma4 12b</code> (balanced, vision/tools/thinking sab tags wala). Phir RAM hona toh bade sizes.</p>
+<p>Model ka <strong><code>tools</code> tag</strong> zaroor dekhein — isi se function-calling wale agent workflows chalte hain. <code>thinking</code> tag wale reasoning models hain.</p>
+<h2>Hardware reality: kitna RAM chahiye</h2>
+<p>Ollama official minimum RAM page publish nahi karta, isliye main <strong>thumb rule</strong> de raha hoon (experience + quantized sizes se). Ye rule post ke baaki hisse mein do baar repeat hota hai, isliye ek hi jagah seedha table de raha hoon:</p>
+<table class="compare-table">
+<thead><tr>
+<th>Aapke paas RAM</th>
+<th>Ye models aaram se chalenge</th>
+</tr></thead>
+<tbody>
+<tr><td><strong>8GB</strong></td><td>3B se 8B tak</td></tr>
+<tr><td><strong>16GB</strong></td><td>14B se 27B tak, comfortable</td></tr>
+<tr><td><strong>32GB</strong>, ya 8GB+ VRAM wala GPU</td><td>30B+ class</td></tr>
+</tbody>
+</table>
+<p>Rule simple hai — model ka download size (GB) ≈ uske liye chahiye RAM ka rough estimate. GPU ho toh VRAM mein fit hona chahiye. CPU par bhi chalta hai, bas speed par dikhta hai (token/second girta hai).</p>
+<p>Sabse pakka test yehi hai: <code>ollama run llama3.2</code> se shuru karein. "Mera laptop handle kar payega" ka answer 30 second mein khud mil jaata hai.</p>
+<p>Live state dekhne ke liye <code>ollama ps</code> chalayein (abhi kaunsa model memory mein loaded hai). RAM turant free karne ke liye <code>ollama stop &lt;model&gt;</code>. Ye chhoti aadat GBs bachati hai.</p>
+<h2>Free kya hai, paid kya (re-verified 23 September 2026)</h2>
+<ul class="list-panel"><li><strong>Local models = always free</strong> (site ka literal line). Koi account nahi, koi credit nahi, koi daily limit nahi — jitna chalao, utna chalao.</li><li><strong>Cloud models + Pro plan = optional paid layer:</strong> Pro <strong>$20/mo</strong> (usme $60 usage included) — dedicated capacity aur faster throughput. Site ke numbers: DeepSeek v4 Flash par 195.6 tok/s vs providers ka 50-98 (August 2026 claim). Data kabhi train nahi hota.</li><li><strong>Hidden cost sirf ek: bijli + disk.</strong> Bade models download mein GBs lete hain (<code>rm</code> karna mat bhooliye) aur laptop battery par meaningful load aata hai.</li></ul>
+<p>₹ context: Pro plan ka $20/month India mein lagbhag ₹1,800 per month hai (rate badalti rehti hai).</p>
+<p>Ye split samajh lo toh pura "Ollama free hai ya paid" wala confusion khatam: <strong>local = free forever, cloud = convenience ka paisa.</strong></p>
+<h2>Apne tools ko Ollama se connect karna (asli maza)</h2>
+<p><code>ollama run</code> sirf shuruaat hai. Ollama service <code>http://localhost:11434</code> par chalta hai, jo OpenAI-compatible API deti hai — matlab:</p>
+<ul class="list-panel"><li><strong>Open WebUI</strong> jaisa interface chahiye toh local server par laga dein — family wale bhi browser se use kar sakte hain.</li><li><strong>Coding agents</strong> (OpenCode, Codex-style CLIs) — Ollama site ke integrations list ke mutabik "one command" se local model par chalte hain. <a href="/pages/blog/opencode-setup-vs-claude-code-cursor-hindi">OpenCode setup</a> wali post mein yahi angle useful aayega.</li><li><strong>Apne scripts:</strong> koi bhi OpenAI-SDK wali codebase, base URL badal ke local model par chal jaati hai.</li></ul>
+<h2>Troubleshooting: common failure states</h2>
+<p>Ye char situations is guide ke baaki hisse se seedhi nikalte hain — koi naya tool ya naya reason nahi:</p>
+<table class="compare-table">
+<thead><tr>
+<th>Kya dikha / hua</th>
+<th>Matlab</th>
+<th>Kya karein</th>
+</tr></thead>
+<tbody>
+<tr><td><code>ollama --version</code> kuch nahi dikhata</td><td>Install ya PATH issue</td><td>Install dobara chalayein; Windows par app system tray mein chal raha hai ya nahi check karein</td></tr>
+<tr><td><code>ollama run X</code> fail, aur X par <code>cloud</code> tag hai</td><td>Wo model library mein local nahi chalta — hosted layer se aata hai (Pro/credits)</td><td>Tag check karein, ya koi non-cloud model chun lein</td></tr>
+<tr><td>Model chalta hai par token/second bahut kam</td><td>Model GPU fit nahi ho raha, CPU par chal raha hai</td><td><code>ollama ps</code> se dekhein; chhota size ya GPU wala model lein</td></tr>
+<tr><td>RAM / disk khatam ho raha hai</td><td>Bade models download + memory mein load hue hain</td><td><code>ollama stop &lt;model&gt;</code> se RAM free karein, <code>ollama rm &lt;model&gt;</code> se disk khaali karein</td></tr>
+<tr><td>Model purana lag raha hai</td><td>Library daily update hoti hai</td><td><code>ollama pull</code> se hamesha latest lein</td></tr>
+</tbody>
+</table>
+<p>Aakhri row par ek practical baat: naye models library mein daily aa rahe hain (gemma4 ka naya tag kuch hi din pehle aaya tha). Isliye version ko tag mein pin karke mat chhodiye — <code>ollama pull</code> hi latest deta hai.</p>
+<h2>Tin limitations, seedhi baat</h2>
+<p>Pehli limitation: local models <strong>cloud frontier jaisi quality nahi</strong> dete. Ollama ka khud ka DeepSWE chart (August 2026) dikhata hai ki open models 63-73% range mein hain jabki top closed 70%+ par.</p>
+<p>Doosri: <strong>cloud tag wale models library mein local nahi chalte.</strong> Wo Ollama ke hosted layer se aate hain (Pro/credits). Isliye <code>ollama run X</code> fail ho toh pehle tag check karein.</p>
+<p>Teesri: update ka wait. Naye models library mein daily aa rahe hain (gemma4 ka naya tag kuch hi din pehle!), aur <code>ollama pull</code> hamesha latest laata hai.</p>
+<p>Ek tip se close: <strong>model size ko task se match karein, bragging se nahi.</strong> Summarize/embedding/boilerplate ke liye 3B kaafi hai. Sirf heavy reasoning mein bade model ka paisa (aur RAM) worth it. <code>ollama run llama3.2</code> aaj chala lijiye — 2 minute aur zero rupaye, bas.</p>
+<section class="source-notes"><h2>Is guide ke claims ke references</h2><p>Har reference ke saamne likha hai ki woh is post ke kis claim ko support karta hai. Links 2026-10-08 ko check kiye gaye; source check ko hands-on test na samjhein.</p><ul class="list-panel"><li><a href="https://ollama.com/" target="_blank" rel="noopener noreferrer">Ollama official site</a> — Ollama’s official site supports download/product identity; local cost, model availability and hardware suitability depend on the user’s machine.</li><li><a href="https://docs.ollama.com/" target="_blank" rel="noopener noreferrer">Ollama documentation</a> — Ollama documentation supports local command and setup guidance; it does not prove that every named model runs on every laptop.</li></ul></section>
+<section>
+<h2>FAQs</h2>
+<details class="faq"><summary>Ollama bilkul free hai?</summary><p>Haan — local models ke liye "always free" (Ollama ki apni pricing, September 2026 verified): koi signup, koi daily limit, koi API bill nahi. Optional paid cheez sirf unka cloud layer hai — Pro plan $20/mo jisme hosted models aur faster throughput milte hain. Local chalana hai toh paisa zero.</p></details><details class="faq"><summary>Ollama ke liye mera laptop enough hai?</summary><p>Thumb rule: 8GB RAM → 3B-8B models (llama3.2, <code>gemma4:e2b</code>); 16GB → 14B-27B; 32GB ya VRAM wala GPU → 30B+ class. Ek cheez samajh lijiye, kyunki <code>gemma4</code> ke tags dekh kar confusion hoti hai. Ollama ke Gemma 4 family mein <strong>"E" ka matlab hai "effective" parameters</strong> — yaani model asal mein bada hai lekin sirf itne parameters chalate hain.</p><p>Ye tags edge devices ke liye banaye gaye hain.
+| Tag | Effective params | Download | Context |
+| --- | --- | --- | --- |
+| <code>gemma4:e2b</code> | 2.3B effective (5.1B embeddings ke saath) | 7.2 GB | 128K |
+| <code>gemma4:e4b</code> | 4.5B effective (8B embeddings ke saath) | 9.6 GB | 128K |
+| <code>gemma4:12b</code> | 12B | 7.6 GB | 256K |
+| <code>gemma4:26b</code> | 25.2B (MoE, sirf 3.8B active) | 19 GB | 256K |
+| <code>gemma4:31b</code> | 30.7B dense | 20 GB | 256K |
+Dekhiye <code>:e2b</code> disk par 7.2 GB hai jabki <code>:12b</code> sirf 7.6 GB — yaani bada number chhota download bhi ho sakta hai.</p><p>Isliye size guess karke nahi, tag dekh kar decide kijiye. Official minimum spec Ollama publish nahi karta. Sabse pakka test: <code>ollama run llama3.2</code> chala lijiye — 30 second mein clear ho jaayega ki speed acceptable hai ya nahi.</p></details><details class="faq"><summary>Ollama aur ChatGPT/Claude ka farak kya hai?</summary><p>ChatGPT/Claude cloud par chalte hain — data company ke server jata hai, monthly/API bill hota hai. Ollama models <strong>aapke machine par</strong> chalte hain: data bahar nahi jaata, internet optional hai (download ke baad), aur bill zero. Trade-off: open models abhi top closed models se quality mein peeche hain — daily heavy writing/research ke liye cloud, private/local tasks ke liye Ollama.</p></details><details class="faq"><summary>Ollama se kaunse models chalayein (2026)?</summary><p>Beginners ke liye: <code>llama3.2</code> (halke laptop), <code>gemma4</code> (Google ka naya multimodal, vision+tools), <code>qwen3.5</code> (multimodal family), <code>gpt-oss</code> (reasoning), <code>qwen2.5-coder</code> (coding). Library mein <code>tools</code>/<code>thinking</code>/<code>vision</code> tags se pata chalta hai kya support hai — aur <code>cloud</code> tag wale models hosted hain, local nahi.</p></details>
+</section>
+<footer class="blog-footer"><p>Free limits aur access rules badalte rehte hain — apne account mein current limits zaroor check karein, aur official details primary source par confirm karein.</p>
+<p><a href="/pages/blog">Baaki AI guides padhein →</a></p></footer>
+<aside class="author-box glass-card" aria-label="About the author">
+<div><strong>Published by MuftAI Editorial Team</strong>
+<p>Provider sources and hands-on testing are separate. Older claims remain under review; no completed test is implied by this byline.</p>
+<p><a href="/author/muftai-editorial-team">Author profile &rarr;</a> &middot; <a href="/pages/editorial-policy">How we verify</a> &middot; <a href="/pages/ai-content-disclosure">AI content disclosure</a> &middot; <a href="/pages/contact">Report an error</a></p></div>
+</aside>
+<p class="report-error"><button type="button" class="muftai-feedback-open" data-feedback-type="Wrong information">Report an error on this page</button></p>
+</article>
+<section class="section-panel"><h2>Related Guides</h2><div class="blog-grid"><a class="blog-card glass-card" href="/pages/blog/cline-free-models-glm-sonar-hindi"><h4>Cline Free Models Setup: GLM, Sonar Kaise Chalein</h4></a><a class="blog-card glass-card" href="/pages/blog/designarena-ai-free-design-tools-hindi"><h4>DesignArena Kya Hai? Free AI Design Tools Samjha</h4></a><a class="blog-card glass-card" href="/pages/blog/higgsfield-ai-24-hour-free-trial-hindi"><h4>Higgsfield AI Free Trial 2026 — Pricing Aur Trial Claim</h4></a><a class="blog-card glass-card" href="/pages/blog/pick-right-free-ai-tool-hindi"><h4>Free AI Tool Kaise Chunein: Chat, Code, Image</h4></a><a class="blog-card glass-card" href="/pages/blog/ai-glossary-agentic-ai-reasoning-hindi"><h4>AI Glossary: Agentic AI, System 1, Reasoning</h4></a><a class="blog-card glass-card" href="/pages/blog/ai-model-names-meaning-hindi"><h4>AI Model Naam Ka Matlab: GPT, Claude, Gemini</h4></a></div></section>
+</section></main>
+<footer class="site-footer">
+<div class="footer-feedback-strip"><strong>Found a mistake or a problem?</strong> <a href="/pages/feedback">Send feedback</a></div>
+<div class="site-shell footer-shell">
+<div>
+<p class="footer-note">Free limits change. Verify official sites before use.</p>
+<p>Updated October 2026 · MuftAI AI Tools Hub</p>
+</div>
+<div class="footer-links"><a href="/pages/about">About</a> · <a href="/author/muftai-editorial-team">Authors</a> · <a href="/pages/contact">Contact</a> · <a href="/pages/privacy-policy">Privacy Policy</a> · <a href="/pages/terms">Terms of Service</a> · <a href="/pages/disclaimer">Disclaimer</a> · <a href="/pages/cookie-policy">Cookie Policy</a> · <a href="/pages/editorial-policy">Editorial Policy</a> · <a href="/pages/ai-content-disclosure">AI Content Disclosure</a> · <a href="/pages/affiliate-disclosure">Affiliate Disclosure</a> · <a href="/pages/copyright-notice">Copyright Notice</a> · <a href="/pages/dmca">DMCA Policy</a> · <a href="/pages/accessibility">Accessibility Statement</a></div>
+</div>
+</footer>
+<div class="consent-banner" id="consentBanner" role="region" aria-label="Browser storage notice" hidden>
+<p>Search history and CV drafts can be saved in this browser. Advertising services may use cookies. This notice does not change advertising preferences. Read the <a href="/pages/cookie-policy">Cookie Policy</a>.</p>
+<button type="button" class="button button-secondary" id="consentAccept">Dismiss notice</button>
+</div>
+<script defer src="/assets/build/chatbot.49eec833cf98.js"></script>
+<button class="muftai-feedback-fab" type="button" id="muftaiFeedbackToggle" aria-haspopup="dialog" aria-expanded="false" aria-controls="muftaiFeedbackDialog">Feedback</button>
+<div class="muftai-feedback-dialog" id="muftaiFeedbackDialog" role="dialog" aria-modal="true" aria-labelledby="muftaiFeedbackTitle" hidden>
+<div class="muftai-feedback-card">
+<div class="muftai-feedback-head"><strong id="muftaiFeedbackTitle">Send feedback</strong>
+<button type="button" class="muftai-feedback-close" id="muftaiFeedbackClose" aria-label="Close the feedback form">&#10005;</button></div>
+<form class="muftai-feedback-form" data-muftai-feedback novalidate>
+<div class="muftai-field"><label for="fb-type">What is this about?</label>
+<select id="fb-type" name="type" required><option value="Problem">Problem</option><option value="Complaint">Complaint</option><option value="Wrong information">Wrong information</option><option value="Suggestion">Suggestion</option><option value="Other">Other</option></select></div>
+<div class="muftai-field"><label for="fb-message">Your message</label>
+<textarea id="fb-message" name="message" rows="5" required minlength="10" maxlength="2000" aria-describedby="fb-hint"></textarea>
+<p class="muftai-hint" id="fb-hint">Between 10 and 2000 characters.</p></div>
+<div class="muftai-field"><label for="fb-email">Reply email (optional)</label>
+<input type="email" id="fb-email" name="email" maxlength="254" autocomplete="email" placeholder="Only if you want a reply"></div>
+<div class="muftai-honeypot" aria-hidden="true"><label for="fb-company">Company</label>
+<input type="text" id="fb-company" name="company" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" name="page" value="">
+<p class="muftai-feedback-status" data-muftai-status role="status" aria-live="polite"></p>
+<div class="muftai-feedback-actions">
+<button type="submit" class="button button-primary" data-muftai-submit>Send feedback</button>
+<button type="button" class="button button-secondary" data-muftai-cancel>Cancel</button>
+</div>
+</form>
+<p class="muftai-feedback-privacy">Feedback is emailed straight to the site owner. Please do not send passwords, card numbers or any sensitive personal data.</p>
+</div>
+</div>
+<script defer src="/assets/build/feedback.343469d32e62.js"></script>
+</body>
+</html>

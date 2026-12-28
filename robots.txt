@@ -1,0 +1,30 @@
+# MuftAI — https://muftai.pages.dev
+# All content is public. Only the client-side search page and the error pages
+# are excluded, so crawl budget stays on real pages.
+# Note: /images/ is deliberately NOT disallowed — the PNG cards there are the
+# og:image and in-content images, and a crawler must be able to fetch them.
+
+User-agent: *
+Allow: /
+# Internal search exposes noindex in its HTML; allow crawling to read it.
+Disallow: /pages/404
+Disallow: /pages/500
+# The feedback endpoint accepts POSTs only; nothing here is a document.
+Disallow: /api/
+
+# AI / answer-engine crawlers are welcome. MuftAI publishes an AI content
+# disclosure and an editorial policy, and its content is licensed for citation
+# with attribution.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://muftai.pages.dev/sitemap.xml

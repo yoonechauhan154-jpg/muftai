@@ -1,0 +1,658 @@
+{
+  "checked": "2026-10-08",
+  "status": "Provider-documented reference links are listed below. MuftAI did not independently run every workflow, and prices, limits, access and availability can change.",
+  "records": {
+    "ai-glossary-agentic-ai-reasoning-hindi": {
+      "sources": [
+        {
+          "label": "OpenAI reasoning models guide",
+          "url": "https://platform.openai.com/docs/guides/reasoning",
+          "claim": "OpenAI defines reasoning-model behavior and API guidance; this does not establish consumer ChatGPT access.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Anthropic extended thinking documentation",
+          "url": "https://docs.anthropic.com/en/docs/build-with-claude/extended-thinking",
+          "claim": "Anthropic documents extended thinking as a model capability; this does not prove free access or a particular model tier.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Gemini thinking documentation",
+          "url": "https://ai.google.dev/gemini-api/docs/thinking",
+          "claim": "Google documents Gemini thinking controls and models; product availability depends on the account and product used.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "ai-model-names-meaning-hindi": {
+      "sources": [
+        {
+          "label": "OpenAI models documentation",
+          "url": "https://platform.openai.com/docs/models",
+          "claim": "OpenAI’s model catalog is the reference for current model names and API identifiers, not a promise that every model is in the free ChatGPT plan.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Anthropic model overview",
+          "url": "https://docs.anthropic.com/en/docs/about-claude/models/overview",
+          "claim": "Anthropic’s model overview is the reference for Claude family names and availability descriptions.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Google Gemini models",
+          "url": "https://ai.google.dev/gemini-api/docs/models",
+          "claim": "Google’s Gemini model page is the reference for Gemini API model names; it does not prove consumer-plan access.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "ashna-ai-astra-agent-chat-hindi": {
+      "sources": [
+        {
+          "label": "AshnaAI official platform",
+          "url": "https://ashna.ai/",
+          "claim": "AshnaAI’s current landing page is the provider reference for the product identity; Astra features, pricing and free access were not independently verified.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "claude-code-free-trial-kaise-le": {
+      "sources": [
+        {
+          "label": "Claude Code overview",
+          "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+          "claim": "Anthropic describes Claude Code and its documented workflow; this page does not establish a free trial.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Anthropic pricing",
+          "url": "https://www.anthropic.com/pricing",
+          "claim": "Anthropic’s pricing page is the place to check current plan and trial terms; no fixed trial duration is claimed here.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "claude-fable-5-1-free-access-hindi": {
+      "sources": [
+        {
+          "label": "Anthropic model overview",
+          "url": "https://docs.anthropic.com/en/docs/about-claude/models/overview",
+          "claim": "Anthropic’s model overview only supports model names actually listed there; it does not independently establish Fable 5.1 free access.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Anthropic pricing",
+          "url": "https://www.anthropic.com/pricing",
+          "claim": "Anthropic’s pricing page is the reference for paid plan terms; a free Fable 5.1 allowance is not established by this link alone.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "claude-fable-5-1-kya-hai-hindi": {
+      "sources": [
+        {
+          "label": "Anthropic model overview",
+          "url": "https://docs.anthropic.com/en/docs/about-claude/models/overview",
+          "claim": "Anthropic’s model overview supports only models listed in the provider catalog; any Fable 5.1 release detail remains unverified unless listed there.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Anthropic newsroom",
+          "url": "https://www.anthropic.com/news",
+          "claim": "Anthropic’s newsroom is the official announcement archive; absence of a matching announcement leaves release claims unverified.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "claude-fable-5-2-leak-hindi": {
+      "sources": [
+        {
+          "label": "Anthropic newsroom",
+          "url": "https://www.anthropic.com/news",
+          "claim": "Anthropic’s newsroom is the official place to check a release announcement; it does not validate a leak or rumored date by itself.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Anthropic model overview",
+          "url": "https://docs.anthropic.com/en/docs/about-claude/models/overview",
+          "claim": "Anthropic’s model overview is the official catalog reference; an absent Fable 5.2 entry leaves model ID, pricing and release claims unverified.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "claude-fable-5-free-hindi": {
+      "sources": [
+        {
+          "label": "Anthropic pricing",
+          "url": "https://www.anthropic.com/pricing",
+          "claim": "Anthropic’s pricing page is the reference for current paid plans; it does not prove a free Fable plan or fixed allowance.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Anthropic model overview",
+          "url": "https://docs.anthropic.com/en/docs/about-claude/models/overview",
+          "claim": "Anthropic’s model overview is the reference for models the provider currently lists; access and limits still depend on the account and plan.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "cline-free-models-glm-sonar-hindi": {
+      "sources": [
+        {
+          "label": "Cline documentation",
+          "url": "https://docs.cline.bot/getting-started/what-is-cline",
+          "claim": "Cline documents the product and setup; it does not establish that a particular GLM or Sonar route is permanently free.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Z.ai official pricing",
+          "url": "https://z.ai/pricing",
+          "claim": "Z.ai pricing is the reference for current GLM/Sonar plan and credit terms; account eligibility and free quotas still require a live check.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "designarena-ai-free-design-tools-hindi": {
+      "sources": [
+        {
+          "label": "Design Arena official site",
+          "url": "https://designarena.ai/",
+          "claim": "Design Arena’s landing page supports the provider/product identity; its free-tool list, limits and output quality were not independently tested.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "free-ai-tools-jaisa-chatgpt-2026": {
+      "sources": [
+        {
+          "label": "ChatGPT official site",
+          "url": "https://chatgpt.com/",
+          "claim": "ChatGPT’s product entry point is the place to check current login and feature prompts; this check was blocked, so access claims are unverified.",
+          "status": "blocked",
+          "http_status": 403,
+          "status_detail": "HTTP 403 blocked this check; access and account claims are unverified."
+        },
+        {
+          "label": "HuggingChat",
+          "url": "https://huggingface.co/chat",
+          "claim": "HuggingChat’s public page is the entry point; guest chat, account prompts and model availability must be checked in the current session.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "You.com official site",
+          "url": "https://you.com/",
+          "claim": "You.com’s public page is the entry point; guest access and current limits were not established by a landing page.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Google Gemini",
+          "url": "https://gemini.google.com/",
+          "claim": "Gemini’s public page is the entry point; account, region and rate-limit conditions must be checked in the current session.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "freebuff-free-coding-agent-hindi": {
+      "sources": [
+        {
+          "label": "Freebuff official site",
+          "url": "https://freebuff.com/",
+          "claim": "Freebuff’s official site is the provider reference for product identity; zero-cost, no-card access and current model limits were not independently verified.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "glm-5-2-free-api-key-hindi": {
+      "sources": [
+        {
+          "label": "Z.ai quick start",
+          "url": "https://docs.z.ai/guides/overview/quick-start",
+          "claim": "Z.ai’s quick-start documentation supports API setup terminology; it does not prove a permanent free key or quota.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Z.ai pricing",
+          "url": "https://z.ai/pricing",
+          "claim": "Z.ai pricing is the reference for current GLM plan and credit terms; free access remains account- and region-dependent.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "google-antigravity-kya-hai-free-hindi": {
+      "sources": [
+        {
+          "label": "Google Antigravity official site",
+          "url": "https://antigravity.google/",
+          "claim": "Google Antigravity’s official site supports the product identity; plan price, model list and free access were not independently verified.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "gpt-6-astra-coding-agents-hindi": {
+      "sources": [
+        {
+          "label": "OpenAI models documentation",
+          "url": "https://platform.openai.com/docs/models",
+          "claim": "OpenAI’s model catalog is the reference for model identifiers and provider descriptions; it does not prove coding-agent availability.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "OpenAI API pricing",
+          "url": "https://platform.openai.com/docs/pricing",
+          "claim": "OpenAI API pricing documents API billing; it does not establish free ChatGPT access or coding-agent limits.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "gpt-6-astra-free-access-hindi": {
+      "sources": [
+        {
+          "label": "OpenAI ChatGPT pricing",
+          "url": "https://openai.com/chatgpt/pricing/",
+          "claim": "OpenAI’s plan comparison is the reference for current ChatGPT features, but this check was blocked; free-access claims are unverified.",
+          "status": "blocked",
+          "http_status": 403,
+          "status_detail": "HTTP 403 blocked this check; plan and feature claims are unverified."
+        },
+        {
+          "label": "OpenAI models documentation",
+          "url": "https://platform.openai.com/docs/models",
+          "claim": "OpenAI’s model catalog does not prove that a named model is available on the free ChatGPT plan.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "OpenAI API pricing",
+          "url": "https://platform.openai.com/docs/pricing",
+          "claim": "OpenAI API pricing concerns API usage and does not prove consumer ChatGPT access or a free quota.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "gpt-6-astra-kya-hai-hindi": {
+      "sources": [
+        {
+          "label": "OpenAI models documentation",
+          "url": "https://platform.openai.com/docs/models",
+          "claim": "OpenAI’s model catalog is the reference for whether a model name is provider-documented; unsupported names remain unverified.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "OpenAI API pricing",
+          "url": "https://platform.openai.com/docs/pricing",
+          "claim": "OpenAI API pricing is relevant only to API cost, not to consumer access or model quality.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "gpt-6-astra-vs-gpt-5-6-sol-hindi": {
+      "sources": [
+        {
+          "label": "OpenAI models documentation",
+          "url": "https://platform.openai.com/docs/models",
+          "claim": "OpenAI’s model catalog can identify provider-documented models; it does not provide a head-to-head benchmark for this comparison.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "OpenAI API pricing",
+          "url": "https://platform.openai.com/docs/pricing",
+          "claim": "OpenAI API pricing can inform cost differences; it does not establish quality, speed or free access.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "higgsfield-ai-24-hour-free-trial-hindi": {
+      "sources": [
+        {
+          "label": "Higgsfield pricing",
+          "url": "https://higgsfield.ai/pricing",
+          "claim": "Higgsfield’s pricing page is the reference for current plans and trial wording; it does not confirm a universal 24-hour or unlimited trial.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Higgsfield official site",
+          "url": "https://higgsfield.ai/",
+          "claim": "Higgsfield’s official site supports the product identity; trial duration, regional access and output limits were not independently tested.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "hyperagent-500-free-credit-sach-hindi": {
+      "sources": [
+        {
+          "label": "HyperAgent official site",
+          "url": "https://hyperagent.ai/",
+          "claim": "HyperAgent’s official site timed out in this check; the $500 free-credit, plan-price and credit-expiry claims are unverified.",
+          "status": "timeout",
+          "http_status": 0,
+          "status_detail": "The request timed out; HyperAgent pricing and credit claims are unverified."
+        }
+      ]
+    },
+    "jev-ai-free-hai-kya-pricing": {
+      "sources": [
+        {
+          "label": "TypeSafe AI official site",
+          "url": "https://typesafe.ai/",
+          "claim": "TypeSafe’s official site is the product/pricing reference; free access and current prices were not independently verified.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "TypeSafe models documentation",
+          "url": "https://docs.typesafe.ai/models",
+          "claim": "TypeSafe’s model documentation is the reference for listed models and access terms; it does not prove a universal free tier.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "jev-ai-kya-hai-hindi": {
+      "sources": [
+        {
+          "label": "TypeSafe AI introduction",
+          "url": "https://docs.typesafe.ai/",
+          "claim": "TypeSafe’s documentation introduces the provider’s terminology; it does not by itself prove Jev performance or free access.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "TypeSafe Jev announcement",
+          "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+          "claim": "The TypeSafe announcement is the source for the stated Jev launch context; output-quality and account-level claims remain untested.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "jev-use-cases-hindi": {
+      "sources": [
+        {
+          "label": "TypeSafe AI use-case documentation",
+          "url": "https://docs.typesafe.ai/concepts",
+          "claim": "TypeSafe’s use-case documentation supports the documented use-case categories; it does not prove that every workflow works as described.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "TypeSafe models documentation",
+          "url": "https://docs.typesafe.ai/models",
+          "claim": "TypeSafe’s model documentation supports model availability terminology; limits and output quality require a live test.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "jev-vs-chatgpt-hindi": {
+      "sources": [
+        {
+          "label": "TypeSafe AI official site",
+          "url": "https://typesafe.ai/",
+          "claim": "TypeSafe’s official site is the provider reference for Jev; it does not supply a neutral Jev-versus-ChatGPT benchmark.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "OpenAI models documentation",
+          "url": "https://platform.openai.com/docs/models",
+          "claim": "OpenAI’s model catalog identifies provider models; it does not establish a head-to-head quality, speed or cost result.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "lm-arena-side-by-side-compare-hindi": {
+      "sources": [
+        {
+          "label": "Arena AI official site",
+          "url": "https://arena.ai/",
+          "claim": "Arena’s official site is the reference for the current comparison interface and model list; rankings change and were not independently reproduced.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Arena AI privacy notice",
+          "url": "https://arena.ai/privacy",
+          "claim": "Arena’s privacy notice is the reference for data-handling language; it does not validate model quality or ranking claims.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "monkeycode-free-tokens-sach-hindi": {
+      "sources": [
+        {
+          "label": "MonkeyCode official site",
+          "url": "https://monkeycode.cc/",
+          "claim": "MonkeyCode’s official site is the provider reference for product identity and offers; free-token amounts were not independently verified.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "MonkeyCode source repository",
+          "url": "https://github.com/chaitin/MonkeyCode",
+          "claim": "The MonkeyCode repository is the source-code and license reference; it does not prove hosted token quotas or free account access.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "nvidia-free-ai-model-kaise-use-kare": {
+      "sources": [
+        {
+          "label": "NVIDIA Build platform",
+          "url": "https://build.nvidia.com/",
+          "claim": "NVIDIA Build is the provider platform reference for listed models and hosted access; a universal 1,000-credit allowance is not established.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "NVIDIA NIM API documentation",
+          "url": "https://docs.api.nvidia.com/nim/reference",
+          "claim": "NVIDIA NIM API documentation supports endpoint and API terminology; free-token quotas and account eligibility require a live billing check.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "ollama-local-ai-models-free-hindi": {
+      "sources": [
+        {
+          "label": "Ollama official site",
+          "url": "https://ollama.com/",
+          "claim": "Ollama’s official site supports download/product identity; local cost, model availability and hardware suitability depend on the user’s machine.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Ollama documentation",
+          "url": "https://docs.ollama.com/",
+          "claim": "Ollama documentation supports local command and setup guidance; it does not prove that every named model runs on every laptop.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "opencode-setup-vs-claude-code-cursor-hindi": {
+      "sources": [
+        {
+          "label": "OpenCode official site",
+          "url": "https://opencode.ai/",
+          "claim": "OpenCode’s official site supports product identity and installation entry points; provider/model billing still depends on the selected route.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "OpenCode documentation",
+          "url": "https://opencode.ai/docs/",
+          "claim": "OpenCode documentation supports current setup/provider terminology; no successful install or model run was performed for this guide.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Anthropic Claude Code overview",
+          "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+          "claim": "Anthropic’s Claude Code overview supports the comparison product identity; it does not prove a fixed price or account requirement in every region.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "pick-right-free-ai-tool-hindi": {
+      "sources": [
+        {
+          "label": "OpenAI ChatGPT pricing",
+          "url": "https://openai.com/chatgpt/pricing/",
+          "claim": "OpenAI’s plan comparison is the reference for ChatGPT features, but this check was blocked; current free-tier comparison claims are unverified.",
+          "status": "blocked",
+          "http_status": 403,
+          "status_detail": "HTTP 403 blocked this check; plan and feature claims are unverified."
+        },
+        {
+          "label": "Anthropic pricing",
+          "url": "https://www.anthropic.com/pricing",
+          "claim": "Anthropic’s pricing page is the reference for Claude plan terms; account, region and current limits still need checking.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Google Gemini",
+          "url": "https://gemini.google.com/",
+          "claim": "Gemini’s product page is the entry point for current account and feature prompts; guest access and limits were not established here.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Ollama official site",
+          "url": "https://ollama.com/",
+          "claim": "Ollama’s official site supports local installation/product identity; hardware, model and electricity costs depend on the user’s setup.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    },
+    "puterjs-free-ai-bina-api-key": {
+      "sources": [
+        {
+          "label": "Puter.js documentation",
+          "url": "https://docs.puter.com/",
+          "claim": "Puter.js documentation supports the documented API/product setup; a no-key workflow still depends on the current service behavior.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Puter.js rate limits and quotas",
+          "url": "https://docs.puter.com/rate-limits-and-quotas",
+          "claim": "Puter.js rate-limit documentation is the reference for quotas; the page does not promise an unlimited allowance.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        },
+        {
+          "label": "Puter.js User-Pays model",
+          "url": "https://docs.puter.com/user-pays-model",
+          "claim": "Puter.js User-Pays documentation explains who bears usage cost; it does not establish that every model call is free.",
+          "status": "resolved",
+          "http_status": 200,
+          "status_detail": "HTTP 200 after redirects."
+        }
+      ]
+    }
+  }
+}

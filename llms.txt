@@ -1,0 +1,58 @@
+# MuftAI
+
+> MuftAI is an independent directory of free AI tools across video, image,
+> text, audio, code and open models. Every listing states what is free, what is
+> not, and when the information was last verified against the provider own
+> pricing page. Last verified: September 2026.
+
+Content is original and may be cited with attribution and a link back.
+Pricing and free-tier figures are snapshots and change frequently — always
+confirm on the official provider site before relying on them.
+
+## Categories
+
+- [Video Tools](https://muftai.pages.dev/pages/video-tools): Compare free AI video generators, motion tools and editors for short-form video, marketing clips and creative projects.
+- [Image Tools](https://muftai.pages.dev/pages/image-tools): Compare free AI image generators for concept art, product visuals, social graphics and marketing assets.
+- [Text Tools](https://muftai.pages.dev/pages/text-tools): Compare AI chatbots and writing assistants for drafting, research, brainstorming and coding help, with access limits clearly labelled.
+- [Audio Tools](https://muftai.pages.dev/pages/audio-tools): Compare free AI audio tools for music generation, text-to-speech, voice work and podcast production.
+- [Coding Tools](https://muftai.pages.dev/pages/code-tools): Compare AI coding assistants, IDE extensions and cloud editors for writing, debugging and deploying software.
+- [Open Models](https://muftai.pages.dev/pages/models-tools): Compare open AI models that can run locally or through compatible hosted services for language, image and speech tasks.
+
+## Selected tools
+
+- [Kling AI](https://muftai.pages.dev/tools/kling-ai): Kling AI roz ke 66 free credits deta hai, aur wahi credits social clips aur branded videos ke liye kaafi hain. Free plan par bhi 5 second tak ka video mil jaata hai, bas ek limit hai: complex scene credits jaldi kha jaate hain.
+- [Google Veo 3](https://muftai.pages.dev/tools/veo-3): Do not assume Veo is included in a free AI Studio account. API pricing, Flow access and Gemini subscriptions are different products with different conditions.
+- [Runway](https://muftai.pages.dev/tools/runway): Runway gives Free accounts 125 one-time credits. Compare that allowance with paid monthly credits and check billing before starting a project.
+- [HeyGen](https://muftai.pages.dev/tools/heygen): HeyGen lists three free videos per month, up to one minute each. Check paid watermark removal and test Hindi pronunciation before using it for a channel.
+- [CapCut](https://muftai.pages.dev/tools/capcut): CapCut export conditions are unverified in this check. Check the export screen on the target platform before relying on a free workflow.
+- [Leonardo AI](https://muftai.pages.dev/tools/leonardo-ai): Leonardo AI roz 150 free tokens deta hai, lekin har generated image PUBLIC rehti hai. Free plan par private mode bilkul nahi hai, aur generation token-based hoti hai, isliye token count limited hi rehta hai.
+- [Bing Image Creator](https://muftai.pages.dev/tools/bing-image-creator): Bing Image Creator par standard speed par images ki koi limit nahi hai, lekin boosts WEEKLY hain, daily nahi, aur max size 1024x1024 hi rehta hai. Microsoft ka DALL-E 3 system browser mein hi kaam karta hai, toh koi app install karne ki zaroorat nahi.
+- [Stable Diffusion](https://muftai.pages.dev/tools/stable-diffusion): Stable Diffusion open-source model hai, isliye community web apps par generation UNLIMITED aur free rehti hai. Koi mandatory account sign-in nahi chahiye, aur prompt controls bahut flexible hain, lekin har interface ka output quality alag ho sakta hai.
+- [Playground AI](https://muftai.pages.dev/tools/playground-ai): Playground AI free plan par har 3 ghante mein 10 images deta hai, bina watermark ke, plus roz 2 downloads. Yahan "1000 images a month" wala claim galat hai; asli free limit har 3 ghante ki hai, aur generation credits par chalti hai.
+- [Adobe Firefly](https://muftai.pages.dev/tools/adobe-firefly): Adobe Firefly ka free plan image generation ke liye har mahine chhota credit allowance deta hai — jo exact number Adobe pricing page par confirm nahi kar paye, isliye apne account mein check kijiye. Commercial-safe output, Generative Fill aur Adobe Creative Cloud ke saath integration hi iski asli taaqat hai; credits limited hone ki wajah se bulk images par yeh sabse tez workflow nahi hai.
+
+## Guides
+
+- [How to Use Kling AI in 2026 — Complete Guide](https://muftai.pages.dev/pages/blog/kling-ai-guide): What 66 daily credits actually gets you, what each scene costs, and where Kling falls short.
+- [Check which Veo product and allowance you can use](https://muftai.pages.dev/pages/blog/veo-3-guide): Do not assume Veo is included in a free AI Studio account. API pricing, Flow access and Gemini subscriptions are different products with different conditions.
+- [Plan a Runway clip before spending trial credits](https://muftai.pages.dev/pages/blog/runway-guide): Runway gives Free accounts 125 one-time credits. Compare that allowance with paid monthly credits and check billing before starting a project.
+- [Check a short Hindi presenter script in HeyGen](https://muftai.pages.dev/pages/blog/heygen-guide): HeyGen lists three free videos per month, up to one minute each. Check paid watermark removal and test Hindi pronunciation before using it for a channel.
+- [Check a CapCut export before editing a full video](https://muftai.pages.dev/pages/blog/capcut-guide): CapCut export conditions are unverified in this check. Check the export screen on the target platform before relying on a free workflow.
+- [How to Use Leonardo AI in 2026 — Complete Guide](https://muftai.pages.dev/pages/blog/leonardo-ai-guide): Leonardo free tokens, what they buy, and how to stop wasting them on re-rolls.
+- [How to Use Bing Image Creator in 2026 — Complete Guide](https://muftai.pages.dev/pages/blog/bing-image-creator-guide): Bing Image Creator speed credits explained, with prompt patterns that actually work.
+- [How to Use Stable Diffusion in 2026 — Complete Guide](https://muftai.pages.dev/pages/blog/stable-diffusion-guide): Running Stable Diffusion locally for free, and the hardware you actually need.
+- [How to Use Playground AI in 2026 — Complete Guide](https://muftai.pages.dev/pages/blog/playground-ai-guide): Playground free generations: model choice, token budget and export limits.
+- [How to Use Adobe Firefly in 2026 — Complete Guide](https://muftai.pages.dev/pages/blog/adobe-firefly-guide): Firefly free credits, commercial safety, and how it compares on output quality.
+- [Check ChatGPT free limits before a real task](https://muftai.pages.dev/pages/blog/chatgpt-guide): ChatGPT plan, model and feature access are unverified in this check because the relevant OpenAI pages were blocked. Check the current account and plan notices directly.
+- [How to Use Claude AI in 2026 — Complete Guide](https://muftai.pages.dev/pages/blog/claude-guide): Claude free plan limits compared with free ChatGPT and Gemini, for real workloads.
+- [How to Use Google Gemini in 2026 — Complete Guide](https://muftai.pages.dev/pages/blog/gemini-guide): Gemini free tier explained: upload limits, context window and where it beats rivals.
+- [How to Use Perplexity in 2026 — Complete Guide](https://muftai.pages.dev/pages/blog/perplexity-guide): Perplexity free searches per day, and when a normal search engine is the better answer.
+- [Compare two models in HuggingChat without hiding the cost](https://muftai.pages.dev/pages/blog/huggingchat-guide): HuggingChat uses Hugging Face Inference Providers. Current billing documentation lists no included credits for free users. Check the cost before sending a request.
+
+## Policies
+
+- [About](https://muftai.pages.dev/pages/about): who we are and how we verify
+- [Editorial policy](https://muftai.pages.dev/pages/editorial-policy): how tools are selected and reviewed
+- [AI content disclosure](https://muftai.pages.dev/pages/ai-content-disclosure): how AI is used in our content
+- [Affiliate disclosure](https://muftai.pages.dev/pages/affiliate-disclosure): how affiliate links work
+- [Corrections / contact](https://muftai.pages.dev/pages/contact): how to report an error

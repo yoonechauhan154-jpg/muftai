@@ -1,0 +1,42 @@
+/* Shared navigation and notice rules, including the standalone CV application. */
+[hidden] { display: none !important; }
+.skip-link { position: absolute; left: 12px; top: -100px; z-index: 100; padding: 12px; background: #fff; color: #111827; }
+.skip-link:focus { top: 12px; }
+.mobile-menu { display: none; }
+.nav-toggle { cursor: pointer; font: inherit; }
+.nav-toggle:focus-visible, .mobile-menu a:focus-visible,
+.search-clear:focus-visible, .search-tag:focus-visible {
+  outline: 3px solid #c4b5fd; outline-offset: 3px;
+}
+.consent-banner {
+  position: static; transform: none; width: min(1120px, calc(100% - 32px));
+  max-width: none; margin: 24px auto; padding: 16px 20px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 16px;
+  border: 1px solid #334155; border-radius: 16px;
+  background: #0f172a; color: #e2e8f0; box-shadow: none;
+}
+.consent-banner p { flex: 1 1 260px; margin: 0; }
+.consent-banner a { color: #c4b5fd; text-decoration: underline; }
+.consent-banner button { flex: 0 0 auto; }
+.search-status { color: #cbd5e1; min-height: 1.6em; }
+.search-result { overflow-wrap: anywhere; }
+.search-label { display: none; }
+.search-input-wrapper input::placeholder { color: #94a3b8; }
+.search-input-wrapper input { padding-left: 28px; }
+.search-page > .content-figure { order: 2; }
+@media (max-width: 900px) {
+  .main-nav { display: none; }
+  .nav-toggle { display: inline-flex; align-items: center; min-height: 44px; }
+  .mobile-menu:not([hidden]) {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 8px 0 16px;
+    gap: 4px; max-height: 65vh; overflow-y: auto;
+  }
+  .mobile-menu .nav-link { display: block; min-height: 44px; padding: 10px 12px; }
+}
+@media (max-width: 780px) {
+  .search-clear { right: 10px; }
+  .search-input-wrapper input { padding-right: 42px; }
+  .search-label { max-width: calc(100% - 90px); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+}
+@media print { .consent-banner, .mobile-menu, .nav-toggle { display: none !important; } }

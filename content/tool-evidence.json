@@ -1,0 +1,267 @@
+{
+  "runway": {
+    "checked": "2026-10-08",
+    "status": "Provider documentation checked; generation and exports not independently tested.",
+    "title": "Runway free credits and paid plans",
+    "description": "Runway gives Free accounts 125 one-time credits. Compare that allowance with paid monthly credits and check billing before starting a project.",
+    "free": "125 one-time credits, not a daily or monthly refill.",
+    "paid": "The annual-billing view lists Standard at US$12/month and Pro at US$28/month. These are annual-plan monthly equivalents, not month-to-month prices. Check checkout for tax and current terms.",
+    "limitations": [
+      "A credit balance does not imply access to every model or export option.",
+      "Standard lists watermark removal. A free no-watermark export has not been verified here."
+    ],
+    "decision": "Useful for a small concept test. If you need recurring production, calculate the credit cost of the selected model before committing to a subscription.",
+    "guide_title": "Plan a Runway clip before spending trial credits",
+    "workflow": [
+      "Write one scene with a single subject, action and camera movement; decide the intended aspect ratio first.",
+      "In your account, record the available model, credit balance, duration, resolution and quoted generation cost before confirming.",
+      "Generate only if the cost fits your remaining trial balance. Review motion and text errors before spending credits on another attempt.",
+      "Download a sample if your plan permits. Check the actual file for resolution and watermark rather than judging the editor preview."
+    ],
+    "sample": "A plain ceramic cup on a wooden desk, steam rising, static camera, soft daylight, no text.",
+    "evaluation": "For a useful test, save the exact model and settings, starting and ending credits, the exported file, and notes on unwanted motion. This is a proposed test, not a reported result.",
+    "sources": [
+      {
+        "label": "Runway pricing — free credits and annual billing",
+        "url": "https://runway.com/pricing",
+        "supports": "125 one-time credits; Standard 12 and Pro 28 USD monthly equivalent with annual billing; paid watermark removal.",
+        "status": "resolved",
+        "http_status": 200,
+        "status_detail": "HTTP 200 after redirects."
+      }
+    ]
+  },
+  "capcut": {
+    "checked": "2026-10-08",
+    "status": "Official export guide returned HTTP 451; watermark and export conditions are unverified in this check.",
+    "title": "CapCut free exports: watermark conditions",
+    "description": "CapCut export conditions are unverified in this check. Check the export screen on the target platform before relying on a free workflow.",
+    "free": "UNVERIFIED: the official watermark/export guide returned HTTP 451. Do not rely on a universal watermark-free desktop, web or mobile claim from this check.",
+    "paid": "UNVERIFIED: Pro and watermark-control conditions could not be checked from the blocked official guide.",
+    "limitations": [
+      "UNVERIFIED: HTTP 451 prevented checking platform, template, location and Pro-feature differences.",
+      "Test a short project on the target platform before editing a full video."
+    ],
+    "decision": "For a simple edit, first test a project made only from your own footage and free elements. Do not spend time on a long edit until the export conditions are clear.",
+    "guide_title": "Check a CapCut export before editing a full video",
+    "workflow": [
+      "Use a short clip you own. Record whether you are using desktop, web or mobile and the app version.",
+      "Make a basic trim without premium templates, music or effects. Inspect the timeline for an added ending card.",
+      "Open export and read any Pro requirement before saving. If a paid element was added accidentally, replace it with your own material or a genuinely free element.",
+      "Watch the entire exported file, including the last seconds. Check corners, ending card, quality and audio; keep the sample as evidence."
+    ],
+    "sample": "Test input: ten seconds of your own desk footage, trimmed to five seconds, with no stock assets or effects.",
+    "evaluation": "Record the exact platform, export settings and whether any watermark or payment prompt appeared. Never remove a watermark from someone else's work to disguise its origin.",
+    "sources": [
+      {
+        "label": "CapCut official watermark/export guide",
+        "url": "https://www.capcut.com/resource/capcut-no-watermark",
+        "supports": "Conditional desktop/web watermark-free exports; mobile Hidden option requires Pro; platform-specific differences.",
+        "status": "blocked",
+        "http_status": 451,
+        "status_detail": "HTTP 451 blocked this check; CapCut export and watermark claims are unverified."
+      }
+    ]
+  },
+  "veo-3": {
+    "checked": "2026-10-08",
+    "status": "Current Google API documentation checked; no free AI Studio, Flow or Gemini video workflow tested.",
+    "title": "Google Veo access: API versus consumer plans",
+    "description": "Do not assume Veo is included in a free AI Studio account. API pricing, Flow access and Gemini subscriptions are different products with different conditions.",
+    "free": "A free Veo 3 workflow in AI Studio is unverified. Google's current Veo 3.1 API pricing lists no free tier; that does not establish the terms for every consumer app or promotion.",
+    "paid": "API charges depend on model, duration and resolution. Consumer subscriptions and offers must be checked separately; no universal Studio plan price is stated here.",
+    "limitations": [
+      "The current API table describes Veo 3.1; it must not be treated as a historical Veo 3 price list.",
+      "Access to AI Studio alone is not evidence that video generation has a free allowance."
+    ],
+    "decision": "With a strict zero budget, use this listing to check eligibility first. Do not activate billing or start a paid render just to follow a guide.",
+    "guide_title": "Check which Veo product and allowance you can use",
+    "workflow": [
+      "Identify the exact product shown in your account: Gemini, Flow, AI Studio or the Gemini API. Record the model version separately.",
+      "Read that product's own plan/credit notice and any trial renewal terms. A free account label is not a generation entitlement.",
+      "If the allowance or price is unclear, stop before submitting a render. For API use, consult the current per-second table.",
+      "If you have a confirmed included allowance, save the displayed conditions and use a single short scene to check actual credit consumption."
+    ],
+    "sample": "A paper boat floating slowly in a shallow tray of water, one static shot, natural light, no people or text.",
+    "evaluation": "This is an eligibility checklist and suggested prompt. There is no claimed successful free output, benchmark, or account-level test.",
+    "sources": [
+      {
+        "label": "Google Gemini API pricing — current Veo section",
+        "url": "https://ai.google.dev/gemini-api/docs/pricing",
+        "supports": "Current Veo 3.1 API free tier is unavailable; pricing varies by model/resolution. Does not prove consumer-app eligibility.",
+        "status": "resolved",
+        "http_status": 200,
+        "status_detail": "HTTP 200 after redirects."
+      }
+    ]
+  },
+  "huggingchat": {
+    "checked": "2026-10-08",
+    "status": "Official announcement and billing documentation checked; no guest chat or model-output test performed.",
+    "title": "HuggingChat access and inference credits",
+    "description": "HuggingChat uses Hugging Face Inference Providers. Current billing documentation lists no included credits for free users. Check the cost before sending a request.",
+    "free": "Current Inference Providers billing documentation lists no included monthly credits for free users; credits must be purchased or supplied by a paid plan. The older Omni announcement's free-credit wording is not evidence of a current free allowance.",
+    "paid": "The current billing table lists US$2 in monthly compute credits for PRO and US$2 per seat for Team or Enterprise. These credits also cover other eligible compute services; additional usage is billed separately.",
+    "limitations": [
+      "No-login chat has not been verified; be prepared to use a Hugging Face account.",
+      "The historical Omni announcement and current billing table differ; use the current table and in-account balance for access decisions.",
+      "Model/provider availability and per-request cost affect how far credits go."
+    ],
+    "decision": "Consider it for small model comparisons when you can track credits. It is not an established zero-login or unlimited-free alternative.",
+    "guide_title": "Compare two models in HuggingChat without hiding the cost",
+    "workflow": [
+      "Open the official service and note whether the task requires sign-in. Do not mistake a public landing page for working guest chat.",
+      "Record the model/provider and available credit balance. If the interface routes automatically, note the model that answered.",
+      "Use the same short, non-sensitive prompt for each candidate. Record the cost or balance change where shown.",
+      "Compare factual mistakes, Hindi wording and manual corrections. Stop when the available allowance is exhausted rather than enabling paid usage accidentally."
+    ],
+    "sample": "Write three short Hindi titles for a tutorial about organising study notes. Use everyday Hindi and do not invent facts.",
+    "evaluation": "Save the prompt, exact model, outputs and credit changes. These suggested comparison criteria do not claim that any model was tested or ranked by MuftAI.",
+    "sources": [
+      {
+        "label": "HuggingChat Omni — official team announcement",
+        "url": "https://huggingface.co/spaces/huggingchat/chat-ui/discussions/764",
+        "supports": "The official team describes HuggingChat Omni routing through Inference Providers. Its October 2025 free-credit wording is historical and is superseded by the current billing table.",
+        "status": "resolved",
+        "http_status": 200,
+        "status_detail": "HTTP 200 after redirects."
+      },
+      {
+        "label": "Hugging Face Inference Providers billing",
+        "url": "https://huggingface.co/docs/inference-providers/en/pricing",
+        "supports": "Current table: no included monthly credits for free users; US$2 for PRO and US$2 per seat for Team/Enterprise. Credits are shared across eligible compute services; extra usage and custom-provider billing are separate.",
+        "status": "resolved",
+        "http_status": 200,
+        "status_detail": "HTTP 200 after redirects."
+      }
+    ]
+  },
+  "replit-ai": {
+    "checked": "2026-10-08",
+    "status": "Official Starter documentation checked; no Agent build or published-app test performed.",
+    "title": "Replit free Starter plan: limits before you build",
+    "description": "Replit Starter has daily Agent credits with a monthly cap and one free published app. Check the publishing lifetime and badge before planning a project.",
+    "free": "Starter includes daily Agent credits subject to a monthly cap and one free published app. The documented published link goes down after 30 days and carries a Made with Replit badge.",
+    "paid": "Full build, badge removal and additional published apps require an upgrade. Current subscription amounts are not confirmed here; check the plan page and checkout before paying.",
+    "limitations": [
+      "The Starter documentation does not substantiate the previous 30 hours / 60 projects / US$20 free-credit promise.",
+      "An app preview is not proof of permanent free hosting; check separate publishing and database usage."
+    ],
+    "decision": "A small prototype is a reasonable first task. For a public site that must remain online, confirm the hosting period and export options before investing in the build.",
+    "guide_title": "Scope a small Replit prototype within Starter limits",
+    "workflow": [
+      "Choose one screen and one task. Avoid paid connectors and unnecessary databases in a first trial.",
+      "Read the Starter allowance and record the balance before asking Agent to build. Keep a copy of the original prompt.",
+      "Try the generated app with normal input, blank input and a narrow mobile screen. Inspect errors and requested dependencies before accepting changes.",
+      "Before publishing, check the displayed lifetime, badge and cloud allowance. Keep your source separately if the preview is temporary."
+    ],
+    "sample": "Create a single-page study timer with start, pause and reset. Use browser JavaScript only, with no accounts, database or external paid services.",
+    "evaluation": "A useful report records Agent credit consumption, bugs found, fixes required and publishing conditions. MuftAI has not run this build yet.",
+    "sources": [
+      {
+        "label": "Replit Starter plan documentation",
+        "url": "https://docs.replit.com/billing/plans/starter-plan",
+        "supports": "Daily capped Agent credits, one free published app, 30-day published link, badge, and upgrade conditions.",
+        "status": "resolved",
+        "http_status": 200,
+        "status_detail": "HTTP 200 after redirects."
+      },
+      {
+        "label": "Replit publishing and database billing",
+        "url": "https://docs.replit.com/billing/about-usage-based-billing",
+        "supports": "Publishing/database resources have separate usage accounting.",
+        "status": "resolved",
+        "http_status": 200,
+        "status_detail": "HTTP 200 after redirects."
+      },
+      {
+        "label": "Replit pricing",
+        "url": "https://replit.com/pricing",
+        "supports": "Check current plans and checkout for your subscription price.",
+        "status": "resolved",
+        "http_status": 200,
+        "status_detail": "HTTP 200 after redirects."
+      }
+    ]
+  },
+  "heygen": {
+    "checked": "2026-10-08",
+    "status": "Official pricing checked; avatar generation, Hindi pronunciation and export quality not independently tested.",
+    "title": "HeyGen free plan: video limits and upgrades",
+    "description": "HeyGen lists three free videos per month, up to one minute each. Check paid watermark removal and test Hindi pronunciation before using it for a channel.",
+    "free": "The pricing page lists 3 videos per month, up to 1 minute each, 1 custom video avatar and 30+ languages. A free export resolution was not clear in the retrieved comparison table.",
+    "paid": "The displayed Creator option is US$29/month with 600 credits and watermark removal. Confirm the billing toggle and checkout before paying; no annual rate is inferred here.",
+    "limitations": [
+      "Do not treat a language count as proof of natural Hindi pronunciation.",
+      "Paid-plan watermark removal is documented; a watermark-free free export has not been tested."
+    ],
+    "decision": "Use a short script to check whether avatar delivery suits your audience. A free quota is too small to assume a full production schedule without testing revisions.",
+    "guide_title": "Check a short Hindi presenter script in HeyGen",
+    "workflow": [
+      "Draft a brief script with a number, a Hindi name and one English product term so pronunciation problems are easy to hear.",
+      "Record the selected avatar, voice/language, plan and remaining monthly allowance before generation.",
+      "Listen to the result and check lip timing, names and captions. Revise only the phrases that failed rather than regenerating a long script blindly.",
+      "Inspect the downloaded file for actual duration, resolution and watermark. Confirm rights for your intended publication separately."
+    ],
+    "sample": "Namaste! Aaj hum teen tareeqon se apne study notes organise karenge. Pehla step: har subject ke liye ek folder banaiye.",
+    "evaluation": "Keep the original script, audio/video sample and pronunciation notes. This is a suggested test, not a claim that Hindi quality or YouTube suitability has been verified.",
+    "sources": [
+      {
+        "label": "HeyGen official pricing and plan comparison",
+        "url": "https://www.heygen.com/pricing",
+        "supports": "3 monthly videos, 1-minute limit, avatar/language allowance; displayed Creator price and paid watermark removal. Free export resolution remains unconfirmed.",
+        "status": "resolved",
+        "http_status": 200,
+        "status_detail": "HTTP 200 after redirects."
+      }
+    ]
+  },
+  "chatgpt": {
+    "checked": "2026-10-08",
+    "status": "OpenAI plan and product URLs returned HTTP 403 in this check; current plan, model and feature claims are unverified here.",
+    "title": "ChatGPT free access and limits: what to check",
+    "description": "ChatGPT plan, model and feature access are unverified in this check because the relevant OpenAI pages were blocked. Check the current account and plan notices directly.",
+    "free": "UNVERIFIED: OpenAI’s plan page returned HTTP 403 in this check. Do not rely on a fixed free model, message, upload or image allowance from this page.",
+    "paid": "UNVERIFIED: current paid plan prices and included features could not be checked from the blocked OpenAI pricing page.",
+    "limitations": [
+      "UNVERIFIED: HTTP 403 prevented verifying current plan and feature comparison.",
+      "No account-level model, limit, upload, image-generation or long-document test was performed."
+    ],
+    "decision": "Use the official plan page and your in-product usage notice to decide whether the free allowance fits. Switch tools or use a local model when the task is sensitive or the allowance ends.",
+    "guide_title": "Check ChatGPT free limits before a real task",
+    "workflow": [
+      "Open the official ChatGPT plan information and record the account type, model shown and current usage notice.",
+      "Use a short non-sensitive prompt first. Do not assume that a visible chat box proves every model or feature is included.",
+      "If you need files, images or long context, check the feature-specific notice before uploading or starting a large task.",
+      "Record the result and any limit message; do not call a browser print or preview an untested feature a successful export."
+    ],
+    "sample": "Summarise this fictional three-sentence study note in Hindi and list one uncertainty.",
+    "evaluation": "A hands-on report would record the account/plan, model, date, prompt, output and limit notice. MuftAI has not run that account-level test.",
+    "sources": [
+      {
+        "label": "OpenAI ChatGPT pricing",
+        "url": "https://openai.com/chatgpt/pricing/",
+        "supports": "Current plan and feature comparison; recheck region and billing details.",
+        "status": "blocked",
+        "http_status": 403,
+        "status_detail": "HTTP 403 blocked this check; plan and feature claims are unverified."
+      },
+      {
+        "label": "ChatGPT official site",
+        "url": "https://chatgpt.com/",
+        "supports": "Current product entry point; access and account prompts must be checked in the user's session.",
+        "status": "blocked",
+        "http_status": 403,
+        "status_detail": "HTTP 403 blocked this check; access and account claims are unverified."
+      },
+      {
+        "label": "OpenAI models documentation",
+        "url": "https://platform.openai.com/docs/models",
+        "supports": "Provider model reference; it is not evidence that every model is available on the free ChatGPT plan.",
+        "status": "resolved",
+        "http_status": 200,
+        "status_detail": "HTTP 200 after redirects."
+      }
+    ]
+  }
+}

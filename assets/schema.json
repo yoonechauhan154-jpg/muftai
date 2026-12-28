@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "MuftAI AI Tools Hub",
+  "url": "https://muftai.pages.dev/",
+  "description": "A curated directory of free AI tools with guides, policies, and search-ready navigation.",
+  "inLanguage": "en",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://muftai.pages.dev/pages/search?q={search_term_string}"
+    },
+    "query-input": "required name=search_term_string"
+  }
+}
