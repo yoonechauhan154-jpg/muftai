@@ -3,7 +3,7 @@
 > MuftAI is an independent directory of free AI tools across video, image,
 > text, audio, code and open models. Every listing states what is free, what is
 > not, and when the information was last verified against the provider own
-> pricing page. Last verified: September 2026.
+> pricing page. Last verified: December 2026.
 
 Content is original and may be cited with attribution and a link back.
 Pricing and free-tier figures are snapshots and change frequently — always
@@ -32,6 +32,9 @@ confirm on the official provider site before relying on them.
 - [Adobe Firefly](https://muftai.pages.dev/tools/adobe-firefly): Adobe Firefly ka free plan image generation ke liye har mahine chhota credit allowance deta hai — jo exact number Adobe pricing page par confirm nahi kar paye, isliye apne account mein check kijiye. Commercial-safe output, Generative Fill aur Adobe Creative Cloud ke saath integration hi iski asli taaqat hai; credits limited hone ki wajah se bulk images par yeh sabse tez workflow nahi hai.
 
 ## Guides
+
+- [Google AI Plus Students Ke Liye 1 Saal Free — 31 Dec Last Date](https://muftai.pages.dev/pages/blog/google-ai-plus-students-free-india-hindi): India ke college students ko Google AI Plus 12 mahine free (Gemini Omni, 2x limits, 400 GB), redeem by 31 December 2026, phir Rs 399/month unless cancelled.
+- [Claude Sonnet 5.6 Free Plan Par Aa Gaya — Opus 5.6 Bhi Launch](https://muftai.pages.dev/pages/blog/claude-sonnet-5-6-free-opus-5-6-hindi): Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on 21 December 2026; Sonnet 5.6 is the new Free plan default on claude.ai, API prices $4/$20 and $2/$10 per million tokens.
 
 - [How to Use Kling AI in 2026 — Complete Guide](https://muftai.pages.dev/pages/blog/kling-ai-guide): What 66 daily credits actually gets you, what each scene costs, and where Kling falls short.
 - [Check which Veo product and allowance you can use](https://muftai.pages.dev/pages/blog/veo-3-guide): Do not assume Veo is included in a free AI Studio account. API pricing, Flow access and Gemini subscriptions are different products with different conditions.
