@@ -1,5 +1,17 @@
 [
  {
+  "name": "MiniCPM-o 5.5 Free Open Source 2026: Voice + Video AI",
+  "category": "Blog",
+  "description": "OpenBMB ne MiniCPM-o 5.5 ke weights Apache 2.0 mein free diye: live voice, video aur tool calling ek saath. Download aur hardware ka sach Hindi mein.",
+  "url": "/pages/blog/minicpm-o-5-5-free-open-source-hindi"
+ },
+ {
+  "name": "MAGI-2 Free Video Model 2026: Sound Ke Saath AI Video",
+  "category": "Blog",
+  "description": "Sand.ai ka MAGI-2 video model weights free download hai aur sound ke saath video banata hai, lekin 8 bade GPU aur commercial license ka catch hai.",
+  "url": "/pages/blog/magi-2-free-video-model-hindi"
+ },
+ {
   "name": "Nano Banana 3 Free Guide 2026: Google Search Mein Photo Edit",
   "category": "Blog",
   "description": "Google ka Nano Banana 3 ab Search, AI Mode aur Lens mein free hai. Roz 25 images, object-level edit aur character consistency — Hindi guide.",
@@ -20,7 +32,7 @@
  {
   "name": "Kimi K3.2 Flash 2026: Sasta Fast AI, 1M Context",
   "category": "Blog",
-  "description": "Moonshot ka Kimi K3.2 Flash: 1M context, image-video input, announced API price $0.30/$1.20. Kahan milega aur free user ke liye matlab, Hindi mein.",
+  "description": "Moonshot ka Kimi K3.2 Flash: 1M context, image-video input, live API price $0.30/$1.20. Kahan milega aur free user ke liye matlab, Hindi mein.",
   "url": "/pages/blog/kimi-k3-2-flash-guide-hindi"
  },
  {

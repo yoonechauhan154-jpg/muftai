@@ -64,3 +64,6 @@ confirm on the official provider site before relying on them.
 
 - [Nano Banana 3 Free Guide 2026: Google Search Mein Photo Edit](https://muftai.pages.dev/pages/blog/nano-banana-3-free-guide-hindi): Google Nano Banana 3 image model free in Search, AI Mode and Lens — 25 images/day without a plan, object-level editing and character consistency.
 - [Gemini Notebook (NotebookLM) Free Guide 2026](https://muftai.pages.dev/pages/blog/gemini-notebook-notebooklm-free-hindi): NotebookLM was renamed Gemini Notebook in July 2026; free tier gives 100 notebooks with 50 sources each, paid limits come with Google AI Plus/Pro/Ultra plans.
+
+- [MiniCPM-o 5.5 Free Open Source 2026: Voice + Video AI](https://muftai.pages.dev/pages/blog/minicpm-o-5-5-free-open-source-hindi): OpenBMB open-sourced MiniCPM-o 5.5 weights on 29 Dec 2026 under Apache 2.0 — live full-duplex voice, video and tool calling in a 35B-A3B model.
+- [MAGI-2 Free Video Model 2026: Sound Ke Saath AI Video](https://muftai.pages.dev/pages/blog/magi-2-free-video-model-hindi): Sand.ai MAGI-2 482B audio-video model weights are free for non-commercial use; needs 8 GPUs with ~240 GB each and a written licence for commercial use.
