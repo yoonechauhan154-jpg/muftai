@@ -21,7 +21,7 @@
 .search-status { color: #5c5c64; min-height: 1.6em; }
 .search-result { overflow-wrap: anywhere; }
 .search-label { display: none; }
-.search-input-wrapper input::placeholder { color: #76767f; }
+.search-input-wrapper input::placeholder { color: #6a6a72; }
 .search-input-wrapper input { padding-left: 28px; }
 .search-page > .content-figure { order: 2; }
 @media (max-width: 900px) {
@@ -81,7 +81,7 @@
 .muftai-field input:focus-visible, .muftai-field select:focus-visible, .muftai-field textarea:focus-visible {
   outline: 3px solid #4f46e5; outline-offset: 2px;
 }
-.muftai-hint, .muftai-feedback-privacy { font-size: .82rem; color: #76767f; margin: 0 0 12px; }
+.muftai-hint, .muftai-feedback-privacy { font-size: .82rem; color: #6a6a72; margin: 0 0 12px; }
 .muftai-honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .muftai-feedback-status { min-height: 1.5em; margin: 0 0 10px; font-size: .9rem; }
 .muftai-feedback-status.is-error { color: #b42318; }
@@ -111,3 +111,7 @@
 }
 
 @media print { .consent-banner, .mobile-menu, .nav-toggle { display: none !important; } }
+
+/* UI polish 2026-12-31: form fields >=16px (no iOS focus zoom), press feedback */
+.muftai-field input, .muftai-field select, .muftai-field textarea { font-size: 1rem; }
+.muftai-feedback-fab:active { transform: scale(.97); }

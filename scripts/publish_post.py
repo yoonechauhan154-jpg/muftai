@@ -637,7 +637,7 @@ HEAD_TEMPLATE = '''<!DOCTYPE html>
 <meta name="twitter:image" content="{image}">
 <meta name="twitter:image:alt" content="{full_title}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="stylesheet" href="/assets/styles.css">
