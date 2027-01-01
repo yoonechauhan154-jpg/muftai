@@ -33,7 +33,7 @@ confirm on the official provider site before relying on them.
 
 ## Guides
 
-- [Google AI Plus Students Ke Liye 1 Saal Free — 31 Dec Last Date](https://muftai.pages.dev/pages/blog/google-ai-plus-students-free-india-hindi): India ke college students ko Google AI Plus 12 mahine free (Gemini Omni, 2x limits, 400 GB), redeem by 31 December 2026, phir Rs 399/month unless cancelled.
+- [Google AI Plus Student Offer 31 Dec 2026 Ko Band](https://muftai.pages.dev/pages/blog/google-ai-plus-students-free-india-hindi): India ke college students ka Google AI Plus 12 mahine free offer 31 December 2026 ko band ho chuka hai (no extension announced); claimed plans renew at Rs 399/month after 12 months unless cancelled.
 - [Claude Sonnet 5.6 Free Plan Par Aa Gaya — Opus 5.6 Bhi Launch](https://muftai.pages.dev/pages/blog/claude-sonnet-5-6-free-opus-5-6-hindi): Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on 21 December 2026; Sonnet 5.6 is the new Free plan default on claude.ai, API prices $4/$20 and $2/$10 per million tokens.
 - [Kimi K3.2 Flash 2026: Sasta Fast AI, 1M Context](https://muftai.pages.dev/pages/blog/kimi-k3-2-flash-guide-hindi): Moonshot AI launched Kimi K3.2 Flash on 22 December 2026, its first Flash model with 1M context and native image/video input; announced API pricing $0.30 input / $1.20 output per million tokens, API and open weights coming in following weeks.
 - [GLM-5.4 Open Weights 2026: 754B Model Download](https://muftai.pages.dev/pages/blog/glm-5-4-open-weights-hindi): Z.ai published GLM-5.4 open weights on Hugging Face on 23 December 2026; about 754B parameters, Loop Transformer, custom GLM-5.4 License, needs large GPU server to self-host.
